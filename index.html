@@ -1671,7 +1671,7 @@
         id: 'termodinamika',
         name: '5. Termodinamika',
         shortName: '5. Termodinamika',
-        kisiSummary: 'Kisi No. 20, 21, 22 & 26',
+        kisiSummary: 'Kisi No. 20, 21, 22 & 26 • 4 Proses Gas Lengkap',
         accent: {
           tabActive: 'bg-orange-600 text-white border-orange-600 shadow-md',
           banner: 'bg-orange-50/80 dark:bg-orange-950/40 border-orange-200 dark:border-orange-800',
@@ -1683,70 +1683,149 @@
           logo: 'from-orange-600 to-rose-600',
           cardHover: 'hover:border-orange-400'
         },
-        summary: 'Mempelajari Hukum 0 & Hukum I Termodinamika beserta 4 proses gas (Kisi No. 20), Mesin Kalor Carnot & Mesin Pendingin (Kisi No. 21), serta hubungan P, V, T pada siklus Carnot dan analisis usaha siklus tertutup pada diagram P-V (Kisi No. 22 & 26).',
-        whiteboardTitle: 'Papan Tulis Konsep Bab 5: Mesin Kalor vs Pendingin (Kisi 21) & Siklus Tertutup P-V (Kisi 22 & 26)',
+        summary: 'Mempelajari Hukum 0 & Hukum I Termodinamika (ΔQ = ΔU + W) beserta aturan tanda +W/-W dan +Q/-Q, 4 proses gas utama sesuai papan tulis (Isokhorik, Isotermik, Isobarik, Adiabatik), Mesin Kalor Carnot & Mesin Pendingin (Kisi No. 21), serta analisis usaha siklus tertutup pada diagram P-V (Kisi No. 22 & 26).',
+        whiteboardTitle: 'Papan Tulis Konsep Bab 5: Peta Hukum I Termodinamika, 4 Proses Gas & Siklus Carnot/P-V',
         whiteboardSvg: [
-          '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">',
+          '<div class="space-y-4">',
           '  <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100">',
-          '    <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-2">Diagram Alir Mesin Kalor vs Mesin Pendingin (Kisi No. 21)</div>',
-          '    <svg viewBox="0 0 320 160" class="w-full h-auto">',
-          '      <rect x="8" y="8" width="144" height="144" rx="8" fill="rgba(234,88,12,0.10)" stroke="var(--svg-orange)"/>',
-          '      <text x="16" y="23" font-size="9.5" font-weight="bold" fill="var(--svg-orange)">MESIN KALOR (Carnot)</text>',
-          '      <rect x="34" y="30" width="76" height="18" rx="4" fill="var(--svg-rose)"/>',
-          '      <text x="45" y="42" font-size="8.5" font-weight="bold" fill="#ffffff">Suhu Tinggi T₁</text>',
-          '      <circle cx="72" cy="76" r="14" fill="var(--svg-orange)"/>',
-          '      <text x="64" y="79" font-size="9" font-weight="bold" fill="#ffffff">MC</text>',
-          '      <line x1="72" y1="48" x2="72" y2="61" stroke="var(--svg-rose)" stroke-width="2"/>',
-          '      <text x="77" y="57" font-size="8" font-weight="bold" fill="var(--svg-rose)">Q₁</text>',
-          '      <line x1="86" y1="76" x2="138" y2="76" stroke="var(--svg-emerald)" stroke-width="2"/>',
-          '      <text x="92" y="71" font-size="8" font-weight="bold" fill="var(--svg-emerald)">W = Q₁-Q₂</text>',
-          '      <line x1="72" y1="90" x2="72" y2="106" stroke="var(--svg-sky)" stroke-width="2"/>',
-          '      <text x="77" y="101" font-size="8" font-weight="bold" fill="var(--svg-sky)">Q₂</text>',
-          '      <rect x="34" y="107" width="76" height="18" rx="4" fill="var(--svg-sky)"/>',
-          '      <text x="45" y="119" font-size="8.5" font-weight="bold" fill="#ffffff">Suhu Rendah T₂</text>',
-          '      <text x="20" y="143" font-size="8.8" font-weight="bold" fill="var(--svg-ink)">η = (1 - T₂/T₁) × 100%</text>',
-          '      <rect x="164" y="8" width="148" height="144" rx="8" fill="rgba(2,132,199,0.10)" stroke="var(--svg-sky)"/>',
-          '      <text x="172" y="23" font-size="9.5" font-weight="bold" fill="var(--svg-sky)">MESIN PENDINGIN (Kulkas)</text>',
-          '      <rect x="190" y="30" width="76" height="18" rx="4" fill="var(--svg-rose)"/>',
-          '      <text x="201" y="42" font-size="8.5" font-weight="bold" fill="#ffffff">Lingkungan T₁</text>',
-          '      <circle cx="228" cy="76" r="14" fill="var(--svg-sky)"/>',
-          '      <text x="220" y="79" font-size="9" font-weight="bold" fill="#ffffff">MP</text>',
-          '      <line x1="228" y1="62" x2="228" y2="49" stroke="var(--svg-rose)" stroke-width="2"/>',
-          '      <text x="233" y="57" font-size="8" font-weight="bold" fill="var(--svg-rose)">Q₁</text>',
-          '      <line x1="296" y1="76" x2="243" y2="76" stroke="var(--svg-amber)" stroke-width="2"/>',
-          '      <text x="248" y="71" font-size="8" font-weight="bold" fill="var(--svg-amber)">W masuk</text>',
-          '      <line x1="228" y1="106" x2="228" y2="91" stroke="var(--svg-sky)" stroke-width="2"/>',
-          '      <text x="233" y="101" font-size="8" font-weight="bold" fill="var(--svg-sky)">Q₂</text>',
-          '      <rect x="190" y="107" width="76" height="18" rx="4" fill="var(--svg-sky)"/>',
-          '      <text x="198" y="119" font-size="8.5" font-weight="bold" fill="#ffffff">Ruang Dingin T₂</text>',
-          '      <text x="176" y="143" font-size="8.8" font-weight="bold" fill="var(--svg-ink)">Kp = Q₂/W = T₂/(T₁ - T₂)</text>',
+          '    <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-2">Peta Papan Tulis Termodinamika: Hukum I, 4 Proses Gas &amp; Aturan Tanda W / Q</div>',
+          '    <svg viewBox="0 0 680 270" class="w-full h-auto">',
+          '      <!-- 1. ISOKHORIK (Kiri Atas) -->',
+          '      <rect x="8" y="8" width="195" height="118" rx="8" fill="rgba(99,102,241,0.08)" stroke="var(--svg-indigo)"/>',
+          '      <text x="16" y="23" font-size="9.5" font-weight="bold" fill="var(--svg-indigo)">① ISOKHORIK (V tetap)</text>',
+          '      <line x1="24" y1="92" x2="82" y2="92" stroke="var(--svg-axis)" stroke-width="1.5"/>',
+          '      <line x1="24" y1="92" x2="24" y2="34" stroke="var(--svg-axis)" stroke-width="1.5"/>',
+          '      <text x="14" y="40" font-size="8.5" font-weight="bold" fill="var(--svg-ink)">P</text>',
+          '      <text x="84" y="95" font-size="8.5" font-weight="bold" fill="var(--svg-ink)">V</text>',
+          '      <line x1="52" y1="84" x2="52" y2="40" stroke="var(--svg-indigo)" stroke-width="2.5"/>',
+          '      <polygon points="52,37 48,45 56,45" fill="var(--svg-indigo)"/>',
+          '      <text x="38" y="103" font-size="8" fill="var(--svg-muted)">V₁ = V₂</text>',
+          '      <text x="90" y="42" font-size="8.5" font-weight="bold" fill="var(--svg-ink)">• ΔV = 0, W = 0</text>',
+          '      <text x="90" y="56" font-size="8.5" font-weight="bold" fill="var(--svg-indigo)">• ΔQ = ΔU</text>',
+          '      <text x="90" y="70" font-size="8.5" fill="var(--svg-ink)">• Q = 3/2 nRΔT</text>',
+          '      <text x="90" y="82" font-size="7.8" fill="var(--svg-muted)">  (monoatomik)</text>',
+          '      <!-- 2. ISOTERMIK (Kiri Bawah) -->',
+          '      <rect x="8" y="138" width="195" height="124" rx="8" fill="rgba(14,165,233,0.08)" stroke="var(--svg-sky)"/>',
+          '      <text x="16" y="153" font-size="9.5" font-weight="bold" fill="var(--svg-sky)">② ISOTERMIK (T tetap)</text>',
+          '      <line x1="24" y1="226" x2="82" y2="226" stroke="var(--svg-axis)" stroke-width="1.5"/>',
+          '      <line x1="24" y1="226" x2="24" y2="168" stroke="var(--svg-axis)" stroke-width="1.5"/>',
+          '      <text x="14" y="174" font-size="8.5" font-weight="bold" fill="var(--svg-ink)">P</text>',
+          '      <text x="84" y="229" font-size="8.5" font-weight="bold" fill="var(--svg-ink)">V</text>',
+          '      <path d="M 30 172 Q 44 212 78 220" fill="none" stroke="var(--svg-sky)" stroke-width="2.5"/>',
+          '      <text x="90" y="172" font-size="8.5" font-weight="bold" fill="var(--svg-ink)">• T₁=T₂, ΔT=0</text>',
+          '      <text x="90" y="186" font-size="8.5" font-weight="bold" fill="var(--svg-sky)">• ΔU = 0</text>',
+          '      <text x="90" y="200" font-size="8.5" font-weight="bold" fill="var(--svg-emerald)">• ΔQ = W</text>',
+          '      <text x="90" y="214" font-size="8.2" fill="var(--svg-ink)">  = nRT ln(V₂/V₁)</text>',
+          '      <!-- PUSAT: TERMODINAMIKA & HK. KE-I -->',
+          '      <rect x="220" y="54" width="215" height="158" rx="10" fill="rgba(234,88,12,0.12)" stroke="var(--svg-orange)" stroke-width="2"/>',
+          '      <rect x="262" y="62" width="130" height="22" rx="5" fill="var(--svg-orange)"/>',
+          '      <text x="278" y="76" font-size="10" font-weight="bold" fill="#ffffff">TERMODINAMIKA</text>',
+          '      <text x="255" y="98" font-size="9" font-weight="bold" fill="var(--svg-ink)">Hk. Ke-I Termodinamika:</text>',
+          '      <rect x="255" y="104" width="144" height="24" rx="5" fill="rgba(234,88,12,0.22)" stroke="var(--svg-orange)" stroke-width="1.5"/>',
+          '      <text x="282" y="120" font-size="11" font-weight="bold" fill="var(--svg-orange)">ΔQ = ΔU + W</text>',
+          '      <text x="232" y="143" font-size="8.3" fill="var(--svg-ink)">Q : Kalor (J) | U : Energi Dalam (J)</text>',
+          '      <text x="232" y="156" font-size="8.3" fill="var(--svg-ink)">W : Usaha = P·ΔV = P(V₂ - V₁)</text>',
+          '      <text x="232" y="170" font-size="8.3" font-weight="bold" fill="var(--svg-indigo)">U = f/2 N k T = f/2 n R T</text>',
+          '      <text x="232" y="183" font-size="8.2" fill="var(--svg-emerald)">ΔU = 3/2 nRΔT (Monoatomik)</text>',
+          '      <text x="232" y="196" font-size="8.2" fill="var(--svg-muted)">Q = m·c·ΔT (tanpa ubah wujud)</text>',
+          '      <!-- Panah Penghubung Pusat ke 4 Proses -->',
+          '      <line x1="220" y1="88" x2="205" y2="72" stroke="var(--svg-indigo)" stroke-width="1.8"/>',
+          '      <line x1="220" y1="168" x2="205" y2="182" stroke="var(--svg-sky)" stroke-width="1.8"/>',
+          '      <line x1="435" y1="88" x2="450" y2="72" stroke="var(--svg-emerald)" stroke-width="1.8"/>',
+          '      <line x1="435" y1="145" x2="450" y2="145" stroke="var(--svg-rose)" stroke-width="1.8"/>',
+          '      <!-- 3. ISOBARIK (Kanan Atas) -->',
+          '      <rect x="452" y="8" width="220" height="104" rx="8" fill="rgba(16,185,129,0.08)" stroke="var(--svg-emerald)"/>',
+          '      <text x="460" y="23" font-size="9.5" font-weight="bold" fill="var(--svg-emerald)">③ ISOBARIK (P tetap)</text>',
+          '      <line x1="468" y1="84" x2="532" y2="84" stroke="var(--svg-axis)" stroke-width="1.5"/>',
+          '      <line x1="468" y1="84" x2="468" y2="32" stroke="var(--svg-axis)" stroke-width="1.5"/>',
+          '      <rect x="480" y="46" width="42" height="38" fill="rgba(16,185,129,0.22)"/>',
+          '      <line x1="480" y1="46" x2="522" y2="46" stroke="var(--svg-emerald)" stroke-width="2.5"/>',
+          '      <text x="482" y="68" font-size="7.8" font-weight="bold" fill="var(--svg-emerald)">W=PΔV</text>',
+          '      <text x="476" y="96" font-size="8" fill="var(--svg-muted)">V₁</text>',
+          '      <text x="516" y="96" font-size="8" fill="var(--svg-muted)">V₂</text>',
+          '      <text x="538" y="42" font-size="8.2" font-weight="bold" fill="var(--svg-ink)">ΔQ = ΔU + W</text>',
+          '      <text x="538" y="56" font-size="8" fill="var(--svg-ink)">= 3/2 nRΔT + nRΔT</text>',
+          '      <text x="538" y="70" font-size="8.5" font-weight="bold" fill="var(--svg-emerald)">= 5/2 nRΔT</text>',
+          '      <text x="538" y="83" font-size="7.8" fill="var(--svg-muted)">(gas monoatomik)</text>',
+          '      <!-- 4. ADIABATIK (Kanan Tengah) -->',
+          '      <rect x="452" y="118" width="220" height="72" rx="8" fill="rgba(244,63,94,0.08)" stroke="var(--svg-rose)"/>',
+          '      <text x="460" y="133" font-size="9.5" font-weight="bold" fill="var(--svg-rose)">④ ADIABATIK (Q = 0)</text>',
+          '      <line x1="468" y1="180" x2="524" y2="180" stroke="var(--svg-axis)" stroke-width="1.5"/>',
+          '      <line x1="468" y1="180" x2="468" y2="140" stroke="var(--svg-axis)" stroke-width="1.5"/>',
+          '      <path d="M 474 142 Q 486 170 518 176" fill="none" stroke="var(--svg-rose)" stroke-width="2.5"/>',
+          '      <text x="532" y="148" font-size="8" fill="var(--svg-ink)">Tidak ada Q masuk/keluar</text>',
+          '      <text x="532" y="162" font-size="8.3" font-weight="bold" fill="var(--svg-rose)">Q = 0 → W = -ΔU</text>',
+          '      <text x="532" y="176" font-size="8" fill="var(--svg-ink)">P₁V₁^γ = P₂V₂^γ</text>',
+          '      <!-- CABANG ATURAN TANDA W & Q (Kanan Bawah) -->',
+          '      <rect x="452" y="195" width="220" height="68" rx="8" fill="rgba(245,158,11,0.10)" stroke="var(--svg-amber)"/>',
+          '      <text x="460" y="209" font-size="8.5" font-weight="bold" fill="var(--svg-emerald)">W (+) : Ekspansi (V₂ &gt; V₁)</text>',
+          '      <text x="460" y="222" font-size="8.5" font-weight="bold" fill="var(--svg-rose)">W (-) : Kompresi (V₁ &gt; V₂)</text>',
+          '      <text x="460" y="238" font-size="8.5" font-weight="bold" fill="var(--svg-sky)">Q (+) : Sistem menerima kalor</text>',
+          '      <text x="460" y="251" font-size="8.5" font-weight="bold" fill="var(--svg-amber)">Q (-) : Sistem melepas kalor</text>',
           '    </svg>',
           '  </div>',
-          '  <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100">',
-          '    <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-2">Grafik Siklus Tertutup Diagram $P\\text{-}V$ (Kisi No. 22 &amp; 26)</div>',
-          '    <svg viewBox="0 0 320 160" class="w-full h-auto">',
-          '      <line x1="35" y1="132" x2="180" y2="132" stroke="var(--svg-axis)" stroke-width="2"/>',
-          '      <line x1="35" y1="132" x2="35" y2="18" stroke="var(--svg-axis)" stroke-width="2"/>',
-          '      <text x="14" y="24" font-size="10.5" font-weight="bold" fill="var(--svg-ink)">P</text>',
-          '      <text x="182" y="136" font-size="10.5" font-weight="bold" fill="var(--svg-ink)">V</text>',
-          '      <rect x="58" y="38" width="96" height="66" fill="rgba(16,185,129,0.22)" stroke="var(--svg-emerald)" stroke-width="2.5"/>',
-          '      <polygon points="110,38 102,34 102,42" fill="var(--svg-emerald)"/>',
-          '      <polygon points="102,104 110,100 110,108" fill="var(--svg-emerald)"/>',
-          '      <text x="74" y="75" font-size="9.5" font-weight="bold" fill="var(--svg-emerald)">W = Luas Siklus</text>',
-          '      <text x="192" y="34" font-size="9.2" font-weight="bold" fill="var(--svg-emerald)">• Searah Jarum Jam:</text>',
-          '      <text x="198" y="48" font-size="8.8" fill="var(--svg-ink)">W &gt; 0 (Mesin Kalor)</text>',
-          '      <text x="192" y="72" font-size="9.2" font-weight="bold" fill="var(--svg-rose)">• Berlawanan Jarum:</text>',
-          '      <text x="198" y="86" font-size="8.8" fill="var(--svg-ink)">W &lt; 0 (Pendingin)</text>',
-          '      <text x="192" y="110" font-size="9.2" font-weight="bold" fill="var(--svg-indigo)">• 1 Siklus Penuh:</text>',
-          '      <text x="198" y="124" font-size="8.8" fill="var(--svg-ink)">ΔU = 0 → Q_tot = W</text>',
-          '    </svg>',
+          '  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">',
+          '    <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100">',
+          '      <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-2">Diagram Alir Mesin Kalor vs Mesin Pendingin (Kisi No. 21)</div>',
+          '      <svg viewBox="0 0 320 160" class="w-full h-auto">',
+          '        <rect x="8" y="8" width="144" height="144" rx="8" fill="rgba(234,88,12,0.10)" stroke="var(--svg-orange)"/>',
+          '        <text x="16" y="23" font-size="9.5" font-weight="bold" fill="var(--svg-orange)">MESIN KALOR (Carnot)</text>',
+          '        <rect x="34" y="30" width="76" height="18" rx="4" fill="var(--svg-rose)"/>',
+          '        <text x="45" y="42" font-size="8.5" font-weight="bold" fill="#ffffff">Suhu Tinggi T₁</text>',
+          '        <circle cx="72" cy="76" r="14" fill="var(--svg-orange)"/>',
+          '        <text x="64" y="79" font-size="9" font-weight="bold" fill="#ffffff">MC</text>',
+          '        <line x1="72" y1="48" x2="72" y2="61" stroke="var(--svg-rose)" stroke-width="2"/>',
+          '        <text x="77" y="57" font-size="8" font-weight="bold" fill="var(--svg-rose)">Q₁</text>',
+          '        <line x1="86" y1="76" x2="138" y2="76" stroke="var(--svg-emerald)" stroke-width="2"/>',
+          '        <text x="92" y="71" font-size="8" font-weight="bold" fill="var(--svg-emerald)">W = Q₁-Q₂</text>',
+          '        <line x1="72" y1="90" x2="72" y2="106" stroke="var(--svg-sky)" stroke-width="2"/>',
+          '        <text x="77" y="101" font-size="8" font-weight="bold" fill="var(--svg-sky)">Q₂</text>',
+          '        <rect x="34" y="107" width="76" height="18" rx="4" fill="var(--svg-sky)"/>',
+          '        <text x="45" y="119" font-size="8.5" font-weight="bold" fill="#ffffff">Suhu Rendah T₂</text>',
+          '        <text x="20" y="143" font-size="8.8" font-weight="bold" fill="var(--svg-ink)">η = (1 - T₂/T₁) × 100%</text>',
+          '        <rect x="164" y="8" width="148" height="144" rx="8" fill="rgba(2,132,199,0.10)" stroke="var(--svg-sky)"/>',
+          '        <text x="172" y="23" font-size="9.5" font-weight="bold" fill="var(--svg-sky)">MESIN PENDINGIN (Kulkas)</text>',
+          '        <rect x="190" y="30" width="76" height="18" rx="4" fill="var(--svg-rose)"/>',
+          '        <text x="201" y="42" font-size="8.5" font-weight="bold" fill="#ffffff">Lingkungan T₁</text>',
+          '        <circle cx="228" cy="76" r="14" fill="var(--svg-sky)"/>',
+          '        <text x="220" y="79" font-size="9" font-weight="bold" fill="#ffffff">MP</text>',
+          '        <line x1="228" y1="62" x2="228" y2="49" stroke="var(--svg-rose)" stroke-width="2"/>',
+          '        <text x="233" y="57" font-size="8" font-weight="bold" fill="var(--svg-rose)">Q₁</text>',
+          '        <line x1="296" y1="76" x2="243" y2="76" stroke="var(--svg-amber)" stroke-width="2"/>',
+          '        <text x="248" y="71" font-size="8" font-weight="bold" fill="var(--svg-amber)">W masuk</text>',
+          '        <line x1="228" y1="106" x2="228" y2="91" stroke="var(--svg-sky)" stroke-width="2"/>',
+          '        <text x="233" y="101" font-size="8" font-weight="bold" fill="var(--svg-sky)">Q₂</text>',
+          '        <rect x="190" y="107" width="76" height="18" rx="4" fill="var(--svg-sky)"/>',
+          '        <text x="198" y="119" font-size="8.5" font-weight="bold" fill="#ffffff">Ruang Dingin T₂</text>',
+          '        <text x="176" y="143" font-size="8.8" font-weight="bold" fill="var(--svg-ink)">Kp = Q₂/W = T₂/(T₁ - T₂)</text>',
+          '      </svg>',
+          '    </div>',
+          '    <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100">',
+          '      <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-2">Grafik Siklus Tertutup Diagram $P\\text{-}V$ (Kisi No. 22 &amp; 26)</div>',
+          '      <svg viewBox="0 0 320 160" class="w-full h-auto">',
+          '        <line x1="35" y1="132" x2="180" y2="132" stroke="var(--svg-axis)" stroke-width="2"/>',
+          '        <line x1="35" y1="132" x2="35" y2="18" stroke="var(--svg-axis)" stroke-width="2"/>',
+          '        <text x="14" y="24" font-size="10.5" font-weight="bold" fill="var(--svg-ink)">P</text>',
+          '        <text x="182" y="136" font-size="10.5" font-weight="bold" fill="var(--svg-ink)">V</text>',
+          '        <rect x="58" y="38" width="96" height="66" fill="rgba(16,185,129,0.22)" stroke="var(--svg-emerald)" stroke-width="2.5"/>',
+          '        <polygon points="110,38 102,34 102,42" fill="var(--svg-emerald)"/>',
+          '        <polygon points="102,104 110,100 110,108" fill="var(--svg-emerald)"/>',
+          '        <text x="74" y="75" font-size="9.5" font-weight="bold" fill="var(--svg-emerald)">W = Luas Siklus</text>',
+          '        <text x="192" y="34" font-size="9.2" font-weight="bold" fill="var(--svg-emerald)">• Searah Jarum Jam:</text>',
+          '        <text x="198" y="48" font-size="8.8" fill="var(--svg-ink)">W &gt; 0 (Mesin Kalor)</text>',
+          '        <text x="192" y="72" font-size="9.2" font-weight="bold" fill="var(--svg-rose)">• Berlawanan Jarum:</text>',
+          '        <text x="198" y="86" font-size="8.8" fill="var(--svg-ink)">W &lt; 0 (Pendingin)</text>',
+          '        <text x="192" y="110" font-size="9.2" font-weight="bold" fill="var(--svg-indigo)">• 1 Siklus Penuh:</text>',
+          '        <text x="198" y="124" font-size="8.8" fill="var(--svg-ink)">ΔU = 0 → Q_tot = W</text>',
+          '      </svg>',
+          '    </div>',
           '  </div>',
           '</div>'
         ].join('\n'),
         traps: [
-          '<strong>Aturan Tanda Hukum I Termodinamika ($\Delta Q = \Delta U + W$):</strong> $Q (+)$ menyerap kalor, $Q (-)$ melepas kalor; $W (+)$ sistem memuai/melakukan kerja, $W (-)$ sistem dimampatkan/dikenai kerja.',
-          '<strong>Kisi No. 21 (Mesin Kalor vs Mesin Pendingin):</strong> Efisiensi Carnot memakai suhu tinggi di penyebut $\\eta = 1 - T_2/T_1$, sedangkan Koefisien Performansi mesin pendingin memakai selisih suhu di penyebut $K_p = T_2/(T_1 - T_2)$.',
-          '<strong>Kisi No. 22 &amp; 26 (Siklus Tertutup $P\\text{-}V$):</strong> Usaha bersih satu siklus sama dengan <strong>luas daerah yang dilingkupi kurva tertutup</strong>, dan perubahan energi dalam satu siklus penuh selalu $\\Delta U_{\\text{siklus}} = 0$.'
+          '<strong>Aturan Tanda Hukum I Termodinamika ($\\Delta Q = \\Delta U + W$):</strong> $W (+)$ jika sistem melakukan kerja / ekspansi ($V_2 > V_1$), $W (-)$ jika sistem menerima kerja / kompresi ($V_1 > V_2$); $Q (+)$ sistem menerima kalor, $Q (-)$ sistem melepas kalor.',
+          '<strong>Perbedaan Kalor Isobarik vs Isokhorik (Monoatomik):</strong> Pada Isokhorik ($W=0$), $\\Delta Q = \\Delta U = \\frac{3}{2} n R \\Delta T$. Pada Isobarik ($W = n R \\Delta T$), $\\Delta Q = \\Delta U + W = \\frac{3}{2} n R \\Delta T + n R \\Delta T = \\frac{5}{2} n R \\Delta T$.',
+          '<strong>Kisi No. 21 (Mesin Kalor vs Mesin Pendingin):</strong> Efisiensi Carnot memakai suhu tinggi di penyebut $\\eta = 1 - T_2/T_1$, sedangkan Koefisien Performansi mesin pendingin memakai selisih suhu di penyebut $K_p = T_2/(T_1 - T_2)$.'
         ],
         formulas: [
           {
@@ -1754,25 +1833,147 @@
             kisiNo: 'Kisi No. 20',
             kisiFilter: '20',
             difficulty: 'Sedang',
-            title: 'Hukum 0, Hukum I Termodinamika & 4 Proses Gas',
-            eq: '$$\\Delta Q = \\Delta U + W \\quad \\Big| \\quad W_{\\text{isobarik}} = P\\Delta V \\quad \\Big| \\quad W_{\\text{isotermik}} = nRT\\ln\\left(\\frac{V_2}{V_1}\\right)$$',
+            title: 'Hukum ke-0 & Hukum ke-I Termodinamika (Aturan Tanda W & Q)',
+            eq: '$$\\Delta Q = \\Delta U + W \\quad \\Big| \\quad U = \\frac{f}{2} N k T = \\frac{f}{2} n R T \\quad \\Big| \\quad W = P \\cdot \\Delta V = P(V_2 - V_1)$$',
             symbols: [
-              '<strong>Hukum 0:</strong> Jika sistem A setimbang termal dengan B dan B setimbang termal dengan C, maka A setimbang termal dengan C ($T_A = T_B = T_C$).',
-              '$\\Delta Q$ : Kalor ($+$ masuk, $-$ keluar) ($\\text{J}$), $\\Delta U$ : Perubahan energi dalam ($\\text{J}$)',
-              '$W$ : Usaha gas ($+$ memuai, $-$ dimampatkan); pada isokhorik $W=0$; pada adiabatik $\\Delta Q = 0 \\Rightarrow \\Delta U = -W$'
+              '<strong>Hukum ke-0:</strong> Jika A setimbang termal dengan B dan B setimbang termal dengan C, maka $T_A = T_B = T_C$.',
+              '$\\Delta Q$ : Kalor ($+$ menerima kalor, $-$ melepas kalor) ($\\text{J}$), $Q = m \\cdot c \\cdot \\Delta T$ (tanpa ubah wujud)',
+              '$\\Delta U$ : Perubahan energi dalam ($\\Delta U = \\frac{3}{2} n R \\Delta T$ untuk gas monoatomik) ($\\text{J}$)',
+              '$W$ : Usaha ($+$ ekspansi $V_2 > V_1$, $-$ kompresi $V_1 > V_2$) ($\\text{J}$)'
             ],
             when: [
-              '<strong>Kapan Dipakai:</strong> Menghitung kalor, usaha, atau perubahan energi dalam gas pada proses isobarik, isokhorik, isotermik, maupun adiabatik.',
-              '<strong>Jebakan Soal:</strong> Jika gas <strong>dimampatkan</strong> dan dikenai usaha $400\\text{ J}$, masukkan $W = -400\\text{ J}$ ke dalam $\\Delta U = \\Delta Q - W$!'
+              '<strong>Kapan Dipakai:</strong> Persamaan induk utama Termodinamika untuk menghitung kalor, usaha, maupun perubahan energi dalam gas pada segala proses.',
+              '<strong>Jebakan Soal:</strong> Hati-hati terhadap tanda negatif! Jika gas <strong>dikompresi</strong> ($V_1 > V_2$) dan <strong>melepas kalor</strong>, baik $W$ maupun $\\Delta Q$ bernilai negatif.'
             ],
             calc: {
               inputs: [
-                { id: 'Q', label: 'Kalor $\\Delta Q$ (+ masuk / - keluar) (J)', val: 1500 },
-                { id: 'W', label: 'Usaha $W$ (+ memuai / - mampat) (J)', val: -400 }
+                { id: 'Q', label: 'Kalor $\\Delta Q$ (+ terima / - lepas) (J)', val: 1500 },
+                { id: 'W', label: 'Usaha $W$ (+ ekspansi / - kompresi) (J)', val: -400 }
               ],
               run: function (v) {
                 const dU = v.Q - v.W;
-                return 'Perubahan Energi Dalam $\\Delta U = ' + dU.toFixed(1) + '\\text{ Joule}$';
+                return 'Perubahan Energi Dalam $\\Delta U = \\Delta Q - W = ' + dU.toFixed(1) + '\\text{ Joule}$';
+              }
+            }
+          },
+          {
+            uid: 'f27a',
+            kisiNo: 'Kisi No. 20 & 22',
+            kisiFilter: '20 22',
+            difficulty: 'Sedang',
+            title: 'Proses 1: Isokhorik (Volume Tetap: V₁ = V₂, ΔV = 0)',
+            eq: '$$V_1 = V_2 \\; (\\Delta V = 0) \\quad \\Longrightarrow \\quad W = 0 \\quad \\Longrightarrow \\quad \\Delta Q = \\Delta U = \\frac{3}{2} n R \\Delta T$$',
+            symbols: [
+              '$W = 0$ : Karena tidak ada perubahan volume ($\\Delta V = 0$), usaha mekanik gas selalu nol',
+              '$\\Delta Q = \\Delta U$ : Seluruh kalor yang masuk/keluar langsung mengubah energi dalam gas',
+              '$\\Delta U = \\frac{3}{2} n R \\Delta T$ untuk gas monoatomik (atau $\\frac{5}{2} n R \\Delta T$ untuk diatomik suhu sedang)',
+              'Berlaku Hukum Gay-Lussac: $\\frac{P_1}{T_1} = \\frac{P_2}{T_2}$ (grafik $P\\text{-}V$ berupa garis vertikal)'
+            ],
+            when: [
+              '<strong>Kapan Dipakai:</strong> Gas dipanaskan atau didinginkan di dalam bejana/tabung kaku tertutup yang volumenya tidak berubah.',
+              '<strong>Jebakan Soal:</strong> Pada diagram $P\\text{-}V$, garis proses vertikal (naik atau turun) memiliki luas di bawah kurva sama dengan nol sehingga $W = 0$.'
+            ],
+            calc: {
+              inputs: [
+                { id: 'n', label: 'Jumlah Mol $n$ (mol)', val: 2 },
+                { id: 'dT', label: 'Perubahan Suhu $\\Delta T$ (K)', val: 100 },
+                { id: 'f', label: 'Derajat Kebebasan $f$ (3 mono / 5 di)', val: 3 }
+              ],
+              run: function (v) {
+                const dU = 0.5 * v.f * v.n * 8.314 * v.dT;
+                return '$W = 0\\text{ J}$ | $\\Delta Q = \\Delta U = ' + dU.toFixed(1) + '\\text{ Joule}$';
+              }
+            }
+          },
+          {
+            uid: 'f27b',
+            kisiNo: 'Kisi No. 20 & 22',
+            kisiFilter: '20 22',
+            difficulty: 'Sedang',
+            title: 'Proses 2: Isotermik (Suhu Tetap: T₁ = T₂, ΔT = 0)',
+            eq: '$$T_1 = T_2 \\; (\\Delta T = 0) \\quad \\Longrightarrow \\quad \\Delta U = 0 \\quad \\Longrightarrow \\quad \\Delta Q = W = n R T \\ln\\left(\\frac{V_2}{V_1}\\right)$$',
+            symbols: [
+              '$\\Delta U = 0$ : Karena suhu mutlak gas konstan ($\\Delta T = 0$), perubahan energi dalam nol',
+              '$\\Delta Q = W$ : Seluruh kalor yang diserap gas diubah sepenuhnya menjadi usaha luar (atau sebaliknya)',
+              '$W = n R T \\ln\\left(\\frac{V_2}{V_1}\\right) = P_1 V_1 \\ln\\left(\\frac{V_2}{V_1}\\right) = n R T \\ln\\left(\\frac{P_1}{P_2}\\right)$',
+              'Berlaku Hukum Boyle: $P_1 V_1 = P_2 V_2$ (grafik $P\\text{-}V$ melengkung hiperbola)'
+            ],
+            when: [
+              '<strong>Kapan Dipakai:</strong> Gas memuai atau dimampatkan secara perlahan di dalam penangas bersuhu konstan ($T_1 = T_2$).',
+              '<strong>Jebakan Soal:</strong> Jika volume membesar $2\\times$ ($V_2 = 2V_1$), gunakan nilai $\\ln(2) \\approx 0,693$. Jika volume mengecil ($V_2 < V_1$), $\\ln(V_2/V_1)$ bernilai negatif ($W < 0$).'
+            ],
+            calc: {
+              inputs: [
+                { id: 'n', label: 'Jumlah Mol $n$ (mol)', val: 2 },
+                { id: 'T', label: 'Suhu Tetap $T$ (K)', val: 300 },
+                { id: 'ratio', label: 'Rasio Volume $V_2 / V_1$', val: 2.718 }
+              ],
+              run: function (v) {
+                const W = v.n * 8.314 * v.T * Math.log(v.ratio);
+                return '$\\Delta U = 0\\text{ J}$ | $\\Delta Q = W = ' + W.toFixed(1) + '\\text{ Joule}$';
+              }
+            }
+          },
+          {
+            uid: 'f27c',
+            kisiNo: 'Kisi No. 20 & 22',
+            kisiFilter: '20 22',
+            difficulty: 'Sedang',
+            title: 'Proses 3: Isobarik (Tekanan Tetap: P₁ = P₂, ΔP = 0)',
+            eq: '$$W = P \\Delta V = P(V_2 - V_1) = n R \\Delta T \\quad \\Big| \\quad \\Delta Q = \\Delta U + W = \\frac{3}{2} n R \\Delta T + n R \\Delta T = \\frac{5}{2} n R \\Delta T$$',
+            symbols: [
+              '$W = P(V_2 - V_1) = n R \\Delta T$ : Usaha gas sama dengan luas persegi panjang di bawah garis mendatar $P\\text{-}V$',
+              '$\\Delta U = \\frac{3}{2} n R \\Delta T$ (monoatomik) atau $\\frac{5}{2} n R \\Delta T$ (diatomik suhu sedang)',
+              '$\\Delta Q = \\frac{5}{2} n R \\Delta T = \\frac{5}{2} P \\Delta V$ (monoatomik) atau $\\frac{7}{2} n R \\Delta T$ (diatomik suhu sedang)',
+              'Berlaku Hukum Charles: $\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$ (grafik $P\\text{-}V$ berupa garis horizontal mendatar)'
+            ],
+            when: [
+              '<strong>Kapan Dipakai:</strong> Gas berada di dalam silinder berpiston bebas gesekan bertekanan luar konstan yang memuai/menyusut saat dipanaskan/didinginkan.',
+              '<strong>Jebakan Soal:</strong> Perhatikan jenis gas! Untuk gas monoatomik $\\Delta Q_{\\text{isobarik}} = \\frac{5}{2} P \\Delta V$, sedangkan untuk gas diatomik suhu sedang $\\Delta Q_{\\text{isobarik}} = \\frac{7}{2} P \\Delta V$.'
+            ],
+            calc: {
+              inputs: [
+                { id: 'P', label: 'Tekanan Tetap $P$ (kPa)', val: 200 },
+                { id: 'V1', label: 'Volume Awal $V_1$ (liter)', val: 3 },
+                { id: 'V2', label: 'Volume Akhir $V_2$ (liter)', val: 8 },
+                { id: 'f', label: 'Derajat Kebebasan $f$ (3 mono / 5 di)', val: 3 }
+              ],
+              run: function (v) {
+                const W = (v.P * 1000) * ((v.V2 - v.V1) * 1e-3);
+                const dU = 0.5 * v.f * W;
+                const Q = dU + W;
+                return '$W = ' + W.toFixed(0) + '\\text{ J}$ | $\\Delta U = ' + dU.toFixed(0) + '\\text{ J}$ | $\\Delta Q = ' + Q.toFixed(0) + '\\text{ J}$';
+              }
+            }
+          },
+          {
+            uid: 'f27d',
+            kisiNo: 'Kisi No. 20 & 22',
+            kisiFilter: '20 22',
+            difficulty: 'Sedang',
+            title: 'Proses 4: Adiabatik (Tidak Ada Kalor Masuk/Keluar: Q = 0)',
+            eq: '$$Q = 0 \\quad \\Longrightarrow \\quad W = -\\Delta U = \\frac{P_1 V_1 - P_2 V_2}{\\gamma - 1} = -\\frac{f}{2} n R \\Delta T \\quad \\Big| \\quad P_1 V_1^\\gamma = P_2 V_2^\\gamma$$',
+            symbols: [
+              '$Q = 0$ : Sistem terisolasi termal sempurna atau proses berlangsung sangat cepat sehingga tidak ada kalor masuk/keluar',
+              '$W = -\\Delta U$ : Saat ekspansi adiabatik ($W > 0$), energi dalam berkurang ($\\Delta U < 0$) sehingga suhu gas turun',
+              '$\\gamma = \\frac{C_p}{C_v} = \\frac{f + 2}{f}$ : Tetapan Laplace ($\\gamma = \\frac{5}{3}$ monoatomik, $\\gamma = \\frac{7}{5}$ diatomik suhu sedang)',
+              'Hubungan suhu-volume adiabatik: $T_1 V_1^{\\gamma - 1} = T_2 V_2^{\\gamma - 1}$'
+            ],
+            when: [
+              '<strong>Kapan Dipakai:</strong> Gas memuai atau dimampatkan secara cepat dalam dinding isolator sempurna ($Q = 0$), serta pada langkah $2 \\to 3$ dan $4 \\to 1$ siklus Carnot.',
+              '<strong>Jebakan Soal:</strong> Pada ekspansi adiabatik, meskipun tidak ada kalor keluar ($Q=0$), suhu gas tetap TURUN karena energi dalam dipakai untuk melakukan usaha luar!'
+            ],
+            calc: {
+              inputs: [
+                { id: 'n', label: 'Jumlah Mol $n$ (mol)', val: 2 },
+                { id: 'T1', label: 'Suhu Awal $T_1$ (K)', val: 500 },
+                { id: 'T2', label: 'Suhu Akhir $T_2$ (K)', val: 300 },
+                { id: 'f', label: 'Derajat Kebebasan $f$ (3 mono / 5 di)', val: 3 }
+              ],
+              run: function (v) {
+                const dU = 0.5 * v.f * v.n * 8.314 * (v.T2 - v.T1);
+                const W = -dU;
+                return '$Q = 0\\text{ J}$ | $\\Delta U = ' + dU.toFixed(1) + '\\text{ J}$ | Usaha $W = ' + W.toFixed(1) + '\\text{ J}$';
               }
             }
           },
@@ -1813,7 +2014,7 @@
             kisiFilter: '22',
             difficulty: 'Sedang',
             title: 'Hubungan P, V, T pada Siklus Carnot (Isotermik & Adiabatik)',
-            eq: '$$P_1 V_1 = P_2 V_2 \\; (\\text{Isotermik}) \\quad \\Big| \\quad P_2 V_2^\\gamma = P_3 V_3^\\gamma \\; (\\text{Adiabatik}) \\quad \\Big| \\quad T_1 V_2^{\\gamma-1} = T_2 V_3^{\\gamma-1}$$',
+            eq: '$$P_1 V_1 = P_2 V_2 \\; (\\text{Isotermik}) \\quad \\Big| \\quad P_2 V_2^\\gamma = P_3 V_3^\\gamma \\; (\\text{Adiabatik}) \\quad \\Big| \\quad \\frac{Q_1}{Q_2} = \\frac{T_1}{T_2}$$',
             symbols: [
               'Langkah $1 \\to 2$ ($T_1$ tetap) dan $3 \\to 4$ ($T_2$ tetap): Ekspansi dan kompresi isotermik',
               'Langkah $2 \\to 3$ dan $4 \\to 1$: Ekspansi dan kompresi adiabatik ($\\Delta Q = 0$)',
