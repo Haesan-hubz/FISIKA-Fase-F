@@ -86,7 +86,7 @@
               PAS Semester 1
             </span>
           </div>
-          <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">Persiapan PAS Kelas XI • 5 Bab + Simulasi + 30 Soal HOTS</p>
+          <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">Persiapan PAS Kelas XI • 5 Bab + Simulasi + 60 Soal HOTS</p>
         </div>
       </div>
 
@@ -100,7 +100,7 @@
         </button>
         <button onclick="switchMainTab('kuis')" id="nav-kuis" class="main-tab-btn px-3.5 py-2 rounded-lg text-xs lg:text-sm font-semibold transition-all flex items-center gap-1.5 cursor-pointer">
           <span>3. Kuis HOTS Paket A & B</span>
-          <span class="px-1.5 py-0.5 text-[10px] font-bold rounded bg-indigo-600 text-white">30 Soal</span>
+          <span class="px-1.5 py-0.5 text-[10px] font-bold rounded bg-indigo-600 text-white">60 Soal</span>
         </button>
       </nav>
 
@@ -125,7 +125,7 @@
         Simulasi
       </button>
       <button onclick="switchMainTab('kuis')" id="mob-kuis" class="mob-tab-btn flex-1 py-2 px-2 rounded-lg text-xs font-semibold text-center truncate cursor-pointer">
-        Kuis A & B
+        Kuis A & B (60)
       </button>
     </div>
   </header>
@@ -163,7 +163,6 @@
          TAB 1: PETA KONSEP & DAFTAR RUMUS (5 BAB)
     ========================================================== -->
     <section id="tab-rumus" class="fade-in space-y-6">
-      <!-- Search & Title Card -->
       <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
           <span id="chapter-kisi-pill" class="inline-block px-2.5 py-1 rounded-md text-xs font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300 mb-2">
@@ -182,16 +181,9 @@
         </div>
       </div>
 
-      <!-- 5 Chapter Sub-Tabs -->
       <div id="chapter-subtabs" class="flex flex-wrap gap-2"></div>
-
-      <!-- Chapter Summary Banner -->
       <div id="chapter-banner" class="rounded-2xl p-4 sm:p-5 border transition-colors"></div>
-
-      <!-- Visual Konsep & Peta Rumus (Gaya Catatan Papan Tulis) -->
       <div id="chapter-whiteboard"></div>
-
-      <!-- Formula Cards Grid (23 Rumus Total) -->
       <div id="formula-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
     </section>
 
@@ -366,18 +358,18 @@
     </section>
 
     <!-- =========================================================
-         TAB 3: KUIS HOTS PAS (PAKET A & PAKET B)
+         TAB 3: KUIS HOTS PAS (PAKET A 30 SOAL & PAKET B 30 SOAL)
     ========================================================== -->
     <section id="tab-kuis" class="hidden fade-in space-y-6">
       <!-- Package Chooser -->
       <div id="quiz-menu" class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
         <div>
           <span class="px-3 py-1 rounded-full text-xs font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300">
-            30 SOAL HOTS • 5 BAB PAS SEMESTER 1
+            60 SOAL HOTS UTUH • PAKET A (30) & PAKET B (30)
           </span>
           <h3 class="text-2xl sm:text-3xl font-extrabold mt-3 text-slate-900 dark:text-white">Pilih Mode Kuis HOTS (Paket A atau Paket B)</h3>
           <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-1">
-            Kedua paket menguji kisi-kisi yang sejajar (PG, MCMA, Benar-Salah, dan Isian Singkat) dengan skenario serta angka yang berbeda.
+            Setiap paket terdiri atas <strong>30 soal HOTS lengkap</strong> dengan komposisi: No. 1–10 Pilihan Ganda (5 opsi), No. 11–24 Pilihan Ganda Kompleks / MCMA (Checkbox), No. 25 Benar-Salah Jamak (Tabel 4 Pernyataan), dan No. 26–30 Isian Singkat.
           </p>
         </div>
 
@@ -387,15 +379,15 @@
             <div class="space-y-2.5">
               <div class="flex items-center justify-between">
                 <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-emerald-600 text-white">PAKET A • LATIHAN MANDIRI</span>
-                <span class="text-xs font-mono font-bold text-emerald-700 dark:text-emerald-400">15 Soal HOTS</span>
+                <span class="text-xs font-mono font-bold text-emerald-700 dark:text-emerald-400">30 Soal HOTS</span>
               </div>
               <h4 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Auto-Correct + Pembahasan Instan</h4>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Begitu kamu memilih jawaban atau menekan tombol <strong>Cek Jawaban</strong>, sistem langsung menampilkan status Benar/Salah berwarna hijau/merah beserta langkah penyelesaian lengkap berformat KaTeX.
+                Begitu kamu memilih jawaban PG atau menekan tombol <strong>Cek Jawaban</strong> pada MCMA, BSJ, dan Isian Singkat, sistem langsung menampilkan koreksi hijau/merah beserta pembahasan lengkap berformat KaTeX.
               </p>
             </div>
             <button onclick="startQuiz('A')" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition-colors cursor-pointer">
-              Mulai Paket A (Latihan Mandiri) →
+              Mulai Paket A (30 Soal Latihan Instan) →
             </button>
           </div>
 
@@ -404,15 +396,15 @@
             <div class="space-y-2.5">
               <div class="flex items-center justify-between">
                 <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-indigo-600 text-white">PAKET B • SIMULASI CBT UJIAN</span>
-                <span class="text-xs font-mono font-bold text-indigo-700 dark:text-indigo-400">15 Soal HOTS • 60 Menit</span>
+                <span class="text-xs font-mono font-bold text-indigo-700 dark:text-indigo-400">30 Soal HOTS • 90 Menit</span>
               </div>
-              <h4 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Timer 60 Menit + Navigasi Soal</h4>
+              <h4 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Timer 90 Menit + Navigasi 1–30</h4>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Simulasi ujian PAS dengan penghitung waktu mundur 60:00, panel navigasi nomor soal, dan rekap nilai akhir serta pembahasan lengkap setelah tombol <strong>Selesai &amp; Kumpulkan</strong> ditekan.
+                Simulasi ujian PAS sesungguhnya tanpa bocoran label bab maupun jawaban selama pengerjaan, dilengkapi penghitung waktu mundur 90:00, penanda ragu-ragu, dan rekap nilai serta pembahasan setelah dikumpulkan.
               </p>
             </div>
             <button onclick="startQuiz('B')" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md transition-colors cursor-pointer">
-              Mulai Paket B (Simulasi CBT) →
+              Mulai Paket B (30 Soal Simulasi CBT) →
             </button>
           </div>
         </div>
@@ -425,7 +417,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-200 dark:border-slate-800">
               <div class="flex flex-wrap items-center gap-2">
                 <span id="q-pkg-tag" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-xs">Paket A</span>
-                <span id="q-num-tag" class="px-3 py-1 rounded-lg bg-indigo-600 text-white font-bold text-xs">Soal 1 / 15</span>
+                <span id="q-num-tag" class="px-3 py-1 rounded-lg bg-indigo-600 text-white font-bold text-xs">Soal 1 / 30</span>
                 <span id="q-type-tag" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-semibold text-xs">Pilihan Ganda</span>
               </div>
               <div class="flex items-center gap-2">
@@ -450,7 +442,7 @@
                 Selanjutnya →
               </button>
               <button onclick="openFinishModal()" id="btn-q-submit" class="hidden px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-md cursor-pointer">
-                Selesai &amp; Kumpulkan ✓
+                Selesai &amp; Kumpulkan Ujian ✓
               </button>
             </div>
           </div>
@@ -458,13 +450,25 @@
 
         <div class="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm h-fit space-y-4">
           <div class="flex items-center justify-between">
-            <h4 class="font-bold text-sm text-slate-900 dark:text-white">Navigasi Nomor Soal</h4>
-            <span id="q-progress-text" class="text-xs font-bold text-indigo-600 dark:text-indigo-400">0 / 15 Terjawab</span>
+            <h4 class="font-bold text-sm text-slate-900 dark:text-white">Navigasi Nomor Soal (1–30)</h4>
+            <span id="q-progress-text" class="text-xs font-bold text-indigo-600 dark:text-indigo-400">0 / 30 Terjawab</span>
           </div>
-          <div id="q-nav-grid" class="grid grid-cols-5 gap-2"></div>
-          <div class="flex flex-col gap-2 pt-3 border-t border-slate-200 dark:border-slate-800">
+          <!-- Filter status soal -->
+          <div class="flex flex-wrap gap-1.5 text-[11px]">
+            <button onclick="setNavFilter('all')" id="nav-filt-all" class="px-2.5 py-1 rounded-lg font-bold bg-indigo-600 text-white cursor-pointer">Semua</button>
+            <button onclick="setNavFilter('unanswered')" id="nav-filt-unanswered" class="px-2.5 py-1 rounded-lg font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">Belum Dijawab</button>
+            <button onclick="setNavFilter('flagged')" id="nav-filt-flagged" class="px-2.5 py-1 rounded-lg font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">Ragu-ragu</button>
+          </div>
+          <div id="q-nav-grid" class="grid grid-cols-6 gap-1.5"></div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 space-y-1 pt-2 border-t border-slate-200 dark:border-slate-800">
+            <div>• No. 1–10: Pilihan Ganda (PG)</div>
+            <div>• No. 11–24: Pilihan Ganda Kompleks (MCMA)</div>
+            <div>• No. 25: Benar / Salah Jamak (BSJ)</div>
+            <div>• No. 26–30: Isian Singkat</div>
+          </div>
+          <div class="flex flex-col gap-2 pt-2 border-t border-slate-200 dark:border-slate-800">
             <button onclick="openFinishModal()" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-bold cursor-pointer">
-              Selesai &amp; Kumpulkan
+              Selesai &amp; Kumpulkan Ujian
             </button>
             <button onclick="exitToQuizMenu()" class="w-full py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-900 dark:hover:text-white text-xs font-semibold cursor-pointer">
               ← Kembali ke Pilihan Paket
@@ -615,7 +619,8 @@
           eqColor: 'text-indigo-300',
           btn: 'bg-indigo-600 hover:bg-indigo-700 text-white',
           calcBg: 'bg-indigo-50/70 dark:bg-indigo-950/40 border-indigo-200 dark:border-indigo-800',
-          logo: 'from-indigo-600 to-violet-600'
+          logo: 'from-indigo-600 to-violet-600',
+          cardHover: 'hover:border-indigo-400'
         },
         summary: 'Mempelajari sifat elastis bahan melalui tegangan, regangan, Modulus Young, Hukum Hooke pada pegas tunggal maupun susunan seri-paralel, serta energi potensial elastis.',
         whiteboardTitle: 'Visual Konsep & Peta Rumus: Kurva F vs Δx & Susunan Pegas Seri vs Paralel',
@@ -803,7 +808,8 @@
           eqColor: 'text-sky-300',
           btn: 'bg-sky-600 hover:bg-sky-700 text-white',
           calcBg: 'bg-sky-50/70 dark:bg-sky-950/40 border-sky-200 dark:border-sky-800',
-          logo: 'from-sky-600 to-cyan-600'
+          logo: 'from-sky-600 to-cyan-600',
+          cardHover: 'hover:border-sky-400'
         },
         summary: 'Mengkaji aliran fluida ideal melalui persamaan debit & kontinuitas, hukum Bernoulli pada pipa mendatar maupun menanjak, tangki bocor Torricelli, serta gaya angkat sayap pesawat.',
         whiteboardTitle: 'Visual Konsep & Peta Rumus: Kontinuitas Pipa Menyempit & Tangki Bocor Torricelli',
@@ -968,7 +974,8 @@
           eqColor: 'text-rose-300',
           btn: 'bg-rose-600 hover:bg-rose-700 text-white',
           calcBg: 'bg-rose-50/70 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800',
-          logo: 'from-rose-600 to-amber-600'
+          logo: 'from-rose-600 to-amber-600',
+          cardHover: 'hover:border-rose-400'
         },
         summary: 'Membahas konversi skala termometer, pemuaian panjang/luas/volume, grafik pemanasan es menjadi uap (5 segmen), Azas Black pada campuran zat, serta laju perpindahan kalor.',
         whiteboardTitle: 'Visual Konsep & Peta Rumus: Grafik Es (-10°C) ke Uap (110°C) & Konduksi Seri',
@@ -1028,7 +1035,7 @@
             ],
             calc: {
               inputs: [
-                { id: 'C', label: 'Suhu Celsius ($^\\circ\\text{C}$)', val: 40 }
+                { id: 'C', label: 'Suhu Celsius ($^\\circ$C)', val: 40 }
               ],
               run: function (v) {
                 const R = 0.8 * v.C;
@@ -1154,7 +1161,8 @@
           eqColor: 'text-emerald-300',
           btn: 'bg-emerald-600 hover:bg-emerald-700 text-white',
           calcBg: 'bg-emerald-50/70 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800',
-          logo: 'from-emerald-600 to-teal-600'
+          logo: 'from-emerald-600 to-teal-600',
+          cardHover: 'hover:border-emerald-400'
         },
         summary: 'Menghubungkan variabel makroskopis gas ideal (P, V, T) dengan gerak partikel mikroskopis: tekanan gas, energi kinetik rata-rata, derajat kebebasan, energi dalam U, serta kecepatan efektif v_rms.',
         whiteboardTitle: 'Visual Konsep & Peta Rumus: Derajat Kebebasan (f) & Pengaruh Suhu Mutlak T',
@@ -1321,15 +1329,14 @@
           eqColor: 'text-orange-300',
           btn: 'bg-orange-600 hover:bg-orange-700 text-white',
           calcBg: 'bg-orange-50/70 dark:bg-orange-950/40 border-orange-200 dark:border-orange-800',
-          logo: 'from-orange-600 to-rose-600'
+          logo: 'from-orange-600 to-rose-600',
+          cardHover: 'hover:border-orange-400'
         },
         summary: 'Mempelajari Hukum I Termodinamika, 4 proses gas pada diagram P-V (Isokhorik, Isotermik, Isobarik, Adiabatik), siklus mesin kalor Carnot, serta mesin pendingin.',
         whiteboardTitle: 'Visual Konsep & Peta Rumus Termodinamika (4 Grafik P-V & Aturan Tanda W / Q)',
         whiteboardSvg: [
           '<div class="space-y-4">',
-          '  <!-- 4 Grafik Proses P-V (1 kolom di HP, 2 kolom di Laptop) -->',
           '  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">',
-          '    <!-- 1. Isokhorik -->',
           '    <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100">',
           '      <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-1">1. Isokhorik ($V$ Tetap)</div>',
           '      <svg viewBox="0 0 300 135" class="w-full h-auto">',
@@ -1346,7 +1353,6 @@
           '        <text x="168" y="94" font-size="9.5" fill="var(--svg-muted)">• Q = 3/2 nRΔT</text>',
           '      </svg>',
           '    </div>',
-          '    <!-- 2. Isotermik -->',
           '    <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100">',
           '      <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-1">2. Isotermik ($T$ Tetap)</div>',
           '      <svg viewBox="0 0 300 135" class="w-full h-auto">',
@@ -1362,7 +1368,6 @@
           '        <text x="168" y="94" font-size="9.5" fill="var(--svg-muted)">• W = nRT ln(V₂/V₁)</text>',
           '      </svg>',
           '    </div>',
-          '    <!-- 3. Isobarik -->',
           '    <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100">',
           '      <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-1">3. Isobarik ($P$ Tetap)</div>',
           '      <svg viewBox="0 0 300 135" class="w-full h-auto">',
@@ -1381,7 +1386,6 @@
           '        <text x="168" y="94" font-size="9.5" fill="var(--svg-muted)">• Q = 5/2 nRΔT (mono)</text>',
           '      </svg>',
           '    </div>',
-          '    <!-- 4. Adiabatik -->',
           '    <div class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100">',
           '      <div class="text-xs font-bold text-orange-700 dark:text-orange-300 mb-1">4. Adiabatik ($Q = 0$)</div>',
           '      <svg viewBox="0 0 300 135" class="w-full h-auto">',
@@ -1398,7 +1402,6 @@
           '      </svg>',
           '    </div>',
           '  </div>',
-          '  <!-- Kotak Tengah Hukum I Termodinamika + Bagan Cabang Aturan Tanda W & Q (Responsif HP & Laptop) -->',
           '  <div class="p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-800 border-2 border-orange-400/70 dark:border-orange-500/60 text-slate-900 dark:text-slate-100 space-y-4">',
           '    <div class="text-center p-3 rounded-xl bg-orange-50 dark:bg-slate-900 border border-orange-200 dark:border-orange-700">',
           '      <div class="text-xs font-extrabold uppercase tracking-wider text-orange-700 dark:text-orange-300">Hukum I Termodinamika (Pusat Peta Konsep)</div>',
@@ -1406,7 +1409,6 @@
           '      <div class="text-xs text-slate-600 dark:text-slate-300 mt-1">$Q$ = Kalor (J) • $U$ = Energi Dalam (J) • $W$ = Usaha (J)</div>',
           '    </div>',
           '    <div class="flex flex-col md:flex-row gap-4">',
-          '      <!-- Cabang Aturan Tanda W -->',
           '      <div class="flex-1 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 space-y-2">',
           '        <div class="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">Aturan Tanda Usaha ($W$):</div>',
           '        <div class="p-2.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-xs text-slate-900 dark:text-slate-100">',
@@ -1416,7 +1418,6 @@
           '          <strong class="text-rose-700 dark:text-rose-300">(-) Negatif:</strong> Sistem menerima kerja / kompresi ($V_1 > V_2$).',
           '        </div>',
           '      </div>',
-          '      <!-- Cabang Aturan Tanda Q -->',
           '      <div class="flex-1 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 space-y-2">',
           '        <div class="text-xs font-extrabold text-orange-700 dark:text-orange-300">Aturan Tanda Kalor ($Q$):</div>',
           '        <div class="p-2.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-xs text-slate-900 dark:text-slate-100">',
@@ -1686,11 +1687,9 @@
       const query = document.getElementById('formula-search').value.toLowerCase().trim();
       const ch = chaptersData.find(function (c) { return c.id === activeChapterId; }) || chaptersData[0];
 
-      // Update logo & pill accent dynamically
       document.getElementById('brand-logo').className = 'w-10 h-10 rounded-xl bg-gradient-to-br ' + ch.accent.logo + ' flex items-center justify-center text-white font-extrabold text-lg shadow-md shrink-0';
       document.getElementById('chapter-kisi-pill').className = 'inline-block px-2.5 py-1 rounded-md text-xs font-bold border mb-2 ' + ch.accent.pill;
 
-      // Chapter Banner
       const bannerEl = document.getElementById('chapter-banner');
       bannerEl.className = 'rounded-2xl p-4 sm:p-5 border transition-colors ' + ch.accent.banner;
       bannerEl.innerHTML =
@@ -1700,7 +1699,6 @@
         '</div>' +
         '<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300">' + ch.summary + '</p>';
 
-      // Whiteboard Diagram & Traps
       const wbEl = document.getElementById('chapter-whiteboard');
       wbEl.innerHTML =
         '<div class="board-grid rounded-2xl p-4 sm:p-6 bg-slate-100/90 dark:bg-slate-900/90 border-2 border-slate-300/80 dark:border-slate-700/80 space-y-4">' +
@@ -1721,7 +1719,6 @@
         '  </div>' +
         '</div>';
 
-      // Filter Formula Cards
       let list = [];
       if (query.length > 0) {
         chaptersData.forEach(function (chap) {
@@ -1866,7 +1863,6 @@
       renderKaTeX();
     }
 
-    // Simulasi 1: Torricelli
     function updateTorricelli() {
       const H = parseFloat(document.getElementById('slider-H').value);
       let h = parseFloat(document.getElementById('slider-h-surf').value);
@@ -1898,17 +1894,14 @@
       const tankW = 105;
       const scale = 25;
 
-      // Ground
       ctx.fillStyle = isDark ? '#334155' : '#cbd5e1';
       ctx.fillRect(20, groundY, 560, 8);
 
-      // Water column
       const waterH = H * scale;
       const waterTopY = groundY - waterH;
       ctx.fillStyle = isDark ? 'rgba(56, 189, 248, 0.35)' : 'rgba(14, 165, 233, 0.32)';
       ctx.fillRect(tankX, waterTopY, tankW, waterH);
 
-      // Tank border
       ctx.strokeStyle = isDark ? '#94a3b8' : '#334155';
       ctx.lineWidth = 3;
       ctx.beginPath();
@@ -1918,7 +1911,6 @@
       ctx.lineTo(tankX + tankW, groundY - 265);
       ctx.stroke();
 
-      // Hole & parabolic jet
       const holeX = tankX + tankW;
       const holeY = waterTopY + h * scale;
       ctx.fillStyle = isDark ? '#020617' : '#f1f5f9';
@@ -1934,7 +1926,6 @@
       }
       ctx.stroke();
 
-      // Labels
       ctx.fillStyle = isDark ? '#f1f5f9' : '#0f172a';
       ctx.font = 'bold 12px JetBrains Mono, monospace';
       ctx.fillText('H = ' + H.toFixed(1) + ' m', tankX + 16, waterTopY - 8);
@@ -1954,7 +1945,6 @@
       ctx.fillText('R = ' + R.toFixed(2) + ' m', (holeX + landX) / 2 - 32, groundY + 34);
     }
 
-    // Simulasi 2: Pegas
     function updatePegas() {
       const k = parseFloat(document.getElementById('slider-k').value);
       const m = parseFloat(document.getElementById('slider-m').value);
@@ -1974,7 +1964,6 @@
       const isDark = document.documentElement.classList.contains('dark');
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-      // Spring drawing on left
       const sx = 105;
       const topY = 38;
       ctx.fillStyle = isDark ? '#475569' : '#94a3b8';
@@ -1998,7 +1987,6 @@
       ctx.font = 'bold 12px Inter, sans-serif';
       ctx.fillText(m + ' kg', sx - 16, endY + 22);
 
-      // Graph F vs dx on right
       const gx = 240, gy = 295, gw = 310, gh = 235;
       ctx.strokeStyle = isDark ? '#94a3b8' : '#475569';
       ctx.lineWidth = 2;
@@ -2036,7 +2024,6 @@
       ctx.fillText('Ep = ' + Ep.toFixed(2) + ' J', gx + pxX * 0.3, gy - pxY * 0.25);
     }
 
-    // Simulasi 3: Mesin Carnot
     function updateCarnot() {
       const T1 = parseFloat(document.getElementById('slider-T1').value);
       let T2 = parseFloat(document.getElementById('slider-T2').value);
@@ -2092,7 +2079,6 @@
       ctx.quadraticCurveTo((p4.x + p1.x) / 2 - 14, (p4.y + p1.y) / 2 + 14, p1.x, p1.y);
       ctx.fill();
 
-      // 4 Carnot Curves
       ctx.lineWidth = 3;
       ctx.strokeStyle = '#ea580c';
       ctx.beginPath();
@@ -2128,9 +2114,15 @@
     }
 
     // ---------------------------------------------------------
-    // 7. TAB 3: KUIS HOTS PAKET A (15 SOAL) & PAKET B (15 SOAL)
+    // 7. TAB 3: BANK SOAL HOTS LENGKAP (30 PAKET A + 30 PAKET B)
+    //    Komposisi wajib per paket:
+    //    No. 1 - 10  (10 Soal) : PG (5 opsi, 1 benar)
+    //    No. 11 - 24 (14 Soal) : MCMA (Checkbox, >1 benar)
+    //    No. 25      (1 Soal)  : BSJ (Tabel 4 pernyataan Benar/Salah)
+    //    No. 26 - 30 (5 Soal)  : ISIAN (Input teks/angka fleksibel)
     // ---------------------------------------------------------
     const quizPackageA = [
+      // === NO. 1 - 10: PILIHAN GANDA BIASA (PG) ===
       {
         id: 'A1',
         type: 'PG',
@@ -2138,7 +2130,7 @@
         question: 'Dua kawat logam X dan Y memiliki panjang awal dan diameter yang sama. Ketika ditarik gaya yang sama besar, kawat X bertambah panjang $2\\text{ mm}$ sedangkan kawat Y bertambah panjang $6\\text{ mm}$. Perbandingan Modulus Young $E_X : E_Y$ adalah ....',
         options: ['$1 : 3$', '$3 : 1$', '$1 : 9$', '$9 : 1$', '$2 : 3$'],
         answer: 1,
-        explanation: 'Diketahui: $L_{0X} = L_{0Y}$, $A_X = A_Y$, $F_X = F_Y$, $\\Delta L_X = 2\\text{ mm}$, $\\Delta L_Y = 6\\text{ mm}$.\\nDitanya: $E_X : E_Y$.\\nDijawab: Karena $E = \\frac{F L_0}{A \\Delta L}$ dengan $F, L_0, A$ sama, maka $E \\propto \\frac{1}{\\Delta L}$. Jadi $E_X : E_Y = \\Delta L_Y : \\Delta L_X = 6 : 2 = 3 : 1$.'
+        explanation: 'Diketahui: $L_{0X} = L_{0Y}$, $A_X = A_Y$, $F_X = F_Y$, $\\Delta L_X = 2\\text{ mm}$, $\\Delta L_Y = 6\\text{ mm}$.\nDijawab: Karena $E = \\frac{F L_0}{A \\Delta L}$ dengan $F, L_0, A$ sama, maka $E \\propto \\frac{1}{\\Delta L}$. Jadi $E_X : E_Y = \\Delta L_Y : \\Delta L_X = 6 : 2 = 3 : 1$.'
       },
       {
         id: 'A2',
@@ -2147,13 +2139,87 @@
         question: 'Sebuah balok bermassa $2\\text{ kg}$ meluncur di bidang datar licin dengan kelajuan $4\\text{ m/s}$ lalu menumbuk pegas horizontal ($k = 800\\text{ N/m}$). Pemendekan maksimum pegas saat balok sesaat berhenti adalah ....',
         options: ['$0,10\\text{ m}$', '$0,20\\text{ m}$', '$0,25\\text{ m}$', '$0,40\\text{ m}$', '$0,50\\text{ m}$'],
         answer: 1,
-        explanation: 'Diketahui: $m = 2\\text{ kg}$, $v = 4\\text{ m/s}$, $k = 800\\text{ N/m}$.\\nDitanya: $\\Delta x_{\\max}$.\\nDijawab: Kekekalan energi mekanik: $\\frac{1}{2}mv^2 = \\frac{1}{2}k(\\Delta x)^2 \\Rightarrow 2(4)^2 = 800(\\Delta x)^2 \\Rightarrow (\\Delta x)^2 = \\frac{32}{800} = 0,04 \\Rightarrow \\Delta x = 0,20\\text{ m}$.'
+        explanation: 'Diketahui: $m = 2\\text{ kg}$, $v = 4\\text{ m/s}$, $k = 800\\text{ N/m}$.\nDijawab: Kekekalan energi mekanik: $\\frac{1}{2}mv^2 = \\frac{1}{2}k(\\Delta x)^2 \\Rightarrow 2(4)^2 = 800(\\Delta x)^2 \\Rightarrow (\\Delta x)^2 = \\frac{32}{800} = 0,04 \\Rightarrow \\Delta x = 0,20\\text{ m}$.'
       },
       {
         id: 'A3',
+        type: 'PG',
+        chapter: 'Fluida Dinamis',
+        question: 'Sebuah tangki terbuka berisi air setinggi $5\\text{ m}$ dari tanah. Pada dinding tangki terdapat lubang kecil pada ketinggian $1,8\\text{ m}$ dari tanah. Jarak mendatar jatuhnya air di tanah diukur dari dinding tangki adalah .... ($g = 10\\text{ m/s}^2$)',
+        options: ['$2,4\\text{ m}$', '$3,6\\text{ m}$', '$4,8\\text{ m}$', '$6,0\\text{ m}$', '$6,4\\text{ m}$'],
+        answer: 2,
+        explanation: 'Diketahui: $H = 5\\text{ m}$, $y = 1,8\\text{ m} \\Rightarrow h = H - y = 3,2\\text{ m}$.\nDijawab: $R = 2\\sqrt{h \\cdot y} = 2\\sqrt{3,2 \\times 1,8} = 2\\sqrt{5,76} = 2(2,4) = 4,8\\text{ m}$.'
+      },
+      {
+        id: 'A4',
+        type: 'PG',
+        chapter: 'Fluida Dinamis',
+        question: 'Air mengalir dalam pipa mendatar dari penampang besar $A_1 = 20\\text{ cm}^2$ ($v_1 = 2\\text{ m/s}$, $P_1 = 1,6 \\times 10^5\\text{ Pa}$) menuju penampang kecil $A_2 = 5\\text{ cm}^2$. Tekanan air di penampang kecil adalah .... ($\\rho = 1000\\text{ kg/m}^3$)',
+        options: ['$1,00 \\times 10^5\\text{ Pa}$', '$1,15 \\times 10^5\\text{ Pa}$', '$1,30 \\times 10^5\\text{ Pa}$', '$1,45 \\times 10^5\\text{ Pa}$', '$1,58 \\times 10^5\\text{ Pa}$'],
+        answer: 2,
+        explanation: 'Dijawab:\n1) Kontinuitas: $A_1 v_1 = A_2 v_2 \\Rightarrow 20(2) = 5 v_2 \\Rightarrow v_2 = 8\\text{ m/s}$.\n2) Bernoulli ($h_1=h_2$): $P_2 = P_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) = 160.000 + 500(4 - 64) = 130.000\\text{ Pa} = 1,30 \\times 10^5\\text{ Pa}$.'
+      },
+      {
+        id: 'A5',
+        type: 'PG',
+        chapter: 'Suhu, Kalor & Perpindahan Kalor',
+        question: 'Termometer buatan X memiliki titik tetap bawah $20^\\circ\\text{X}$ dan titik tetap atas $140^\\circ\\text{X}$. Jika suhu benda terukur $45^\\circ\\text{C}$, angka yang terbaca pada termometer X adalah ....',
+        options: ['$54^\\circ\\text{X}$', '$64^\\circ\\text{X}$', '$74^\\circ\\text{X}$', '$84^\\circ\\text{X}$', '$94^\\circ\\text{X}$'],
+        answer: 2,
+        explanation: 'Dijawab: $\\frac{C}{100} = \\frac{X - X_b}{X_a - X_b} \\Rightarrow \\frac{45}{100} = \\frac{X - 20}{140 - 20} \\Rightarrow 0,45 \\times 120 = X - 20 \\Rightarrow X = 54 + 20 = 74^\\circ\\text{X}$.'
+      },
+      {
+        id: 'A6',
+        type: 'PG',
+        chapter: 'Suhu, Kalor & Perpindahan Kalor',
+        question: 'Sebanyak $100\\text{ g}$ es bersuhu $-10^\\circ\\text{C}$ dicampur dengan $200\\text{ g}$ air bersuhu $80^\\circ\\text{C}$. Jika $c_{\\text{es}} = 0,5\\text{ kal/g}^\\circ\\text{C}$, $L_f = 80\\text{ kal/g}$, dan $c_{\\text{air}} = 1\\text{ kal/g}^\\circ\\text{C}$, suhu akhir campuran adalah ....',
+        options: ['$15^\\circ\\text{C}$', '$20^\\circ\\text{C}$', '$25^\\circ\\text{C}$', '$30^\\circ\\text{C}$', '$40^\\circ\\text{C}$'],
+        answer: 2,
+        explanation: 'Dijawab: $Q_{\\text{lepas}} = Q_{\\text{terima}} \\Rightarrow 200(1)(80 - T_c) = 100(0,5)(10) + 100(80) + 100(1)(T_c - 0) \\Rightarrow 16.000 - 200T_c = 8.500 + 100T_c \\Rightarrow 300T_c = 7.500 \\Rightarrow T_c = 25^\\circ\\text{C}$.'
+      },
+      {
+        id: 'A7',
+        type: 'PG',
+        chapter: 'Teori Kinetik Gas',
+        question: 'Gas ideal dalam silinder tertutup bersuhu $27^\\circ\\text{C}$ dan bertekanan $2\\text{ atm}$. Jika gas dipanaskan hingga $327^\\circ\\text{C}$ dan volumenya diperbesar menjadi $3$ kali semula, tekanan akhirnya menjadi ....',
+        options: ['$0,75\\text{ atm}$', '$1,33\\text{ atm}$', '$2,00\\text{ atm}$', '$3,00\\text{ atm}$', '$4,00\\text{ atm}$'],
+        answer: 1,
+        explanation: 'Diketahui: $T_1 = 300\\text{ K}$, $T_2 = 600\\text{ K}$, $P_1 = 2\\text{ atm}$, $V_2 = 3V_1$.\nDijawab: $\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2} \\Rightarrow \\frac{2 V_1}{300} = \\frac{P_2 (3V_1)}{600} \\Rightarrow P_2 = \\frac{4}{3} \\approx 1,33\\text{ atm}$.'
+      },
+      {
+        id: 'A8',
+        type: 'PG',
+        chapter: 'Teori Kinetik Gas',
+        question: 'Sebanyak $4\\text{ mol}$ gas diatomik pada suhu sedang $300\\text{ K}$ ($f = 5$, $R = 8,31\\text{ J/mol}\\cdot\\text{K}$) berada di dalam tabung tertutup. Besar energi dalam total gas tersebut adalah ....',
+        options: ['$14.958\\text{ J}$', '$19.944\\text{ J}$', '$24.930\\text{ J}$', '$29.916\\text{ J}$', '$34.902\\text{ J}$'],
+        answer: 2,
+        explanation: 'Dijawab: $U = \\frac{f}{2} n R T = \\frac{5}{2} \\times 4 \\times 8,31 \\times 300 = 10 \\times 2.493 = 24.930\\text{ J}$.'
+      },
+      {
+        id: 'A9',
+        type: 'PG',
+        chapter: 'Termodinamika',
+        question: 'Mesin Carnot bekerja di antara suhu reservoir tinggi $527^\\circ\\text{C}$ dan reservoir rendah $127^\\circ\\text{C}$. Jika mesin menyerap kalor $4.000\\text{ J}$ tiap siklus, usaha bersih yang dihasilkan adalah ....',
+        options: ['$1.000\\text{ J}$', '$1.500\\text{ J}$', '$2.000\\text{ J}$', '$2.500\\text{ J}$', '$3.000\\text{ J}$'],
+        answer: 2,
+        explanation: 'Diketahui: $T_1 = 527 + 273 = 800\\text{ K}$, $T_2 = 127 + 273 = 400\\text{ K}$, $Q_1 = 4.000\\text{ J}$.\nDijawab: $\\eta = 1 - \\frac{400}{800} = 0,5$ ($50\\%$). Usaha $W = \\eta \\cdot Q_1 = 0,5 \\times 4.000 = 2.000\\text{ J}$.'
+      },
+      {
+        id: 'A10',
+        type: 'PG',
+        chapter: 'Termodinamika',
+        question: 'Gas ideal mengalami proses isobarik pada tekanan $2 \\times 10^5\\text{ Pa}$ sehingga volumenya memuai dari $1,5\\text{ liter}$ menjadi $4,5\\text{ liter}$. Jika kalor yang diserap gas sebesar $1.500\\text{ J}$, pertambahan energi dalam gas tersebut adalah ....',
+        options: ['$600\\text{ J}$', '$750\\text{ J}$', '$900\\text{ J}$', '$1.200\\text{ J}$', '$2.100\\text{ J}$'],
+        answer: 2,
+        explanation: 'Dijawab: $W = P \\Delta V = (2 \\times 10^5)(4,5 - 1,5)\\times 10^{-3} = 600\\text{ J}$. Hukum I Termodinamika: $\\Delta U = Q - W = 1.500 - 600 = 900\\text{ J}$.'
+      },
+
+      // === NO. 11 - 24: PILIHAN GANDA KOMPLEKS / MCMA (14 SOAL) ===
+      {
+        id: 'A11',
         type: 'MCMA',
         chapter: 'Elastisitas & Hukum Hooke',
-        question: 'Dua pegas identik masing-masing memiliki konstanta $k = 300\\text{ N/m}$. Pernyataan berikut yang BENAR saat kedua pegas ditarik gaya $F = 60\\text{ N}$ adalah .... (Pilih semua yang benar)',
+        question: 'Dua pegas identik masing-masing memiliki konstanta $k = 300\\text{ N/m}$. Pernyataan berikut yang BENAR saat kedua pegas ditarik gaya $F = 60\\text{ N}$ adalah ....',
         options: [
           'Konstanta pengganti susunan paralel ($600\\text{ N/m}$) bernilai $4$ kali konstanta susunan seri ($150\\text{ N/m}$).',
           'Pertambahan panjang total pada susunan seri adalah $0,40\\text{ m}$.',
@@ -2161,31 +2227,41 @@
           'Energi potensial pegas pada susunan seri ($12\\text{ J}$) lebih besar daripada susunan paralel ($3\\text{ J}$).'
         ],
         answer: [0, 1, 3],
-        explanation: 'Dijawab:\\n1) $k_p = 300 + 300 = 600\\text{ N/m}$ dan $k_s = 300/2 = 150\\text{ N/m}$, rasio $600/150 = 4$ (Benar).\\n2) $\\Delta x_s = F / k_s = 60 / 150 = 0,40\\text{ m}$ (Benar).\\n3) Pada paralel gaya dibagi dua: $F_1 = F_2 = 30\\text{ N}$ (Salah).\\n4) $E_{p,\\text{seri}} = \\frac{1}{2}(150)(0,4)^2 = 12\\text{ J} > E_{p,\\text{paralel}} = \\frac{1}{2}(600)(0,1)^2 = 3\\text{ J}$ (Benar).'
+        explanation: 'Dijawab:\n1) $k_p = 300 + 300 = 600\\text{ N/m}$ dan $k_s = 300/2 = 150\\text{ N/m}$, rasio $600/150 = 4$ (Benar).\n2) $\\Delta x_s = F / k_s = 60 / 150 = 0,40\\text{ m}$ (Benar).\n3) Pada paralel gaya dibagi dua: $F_1 = F_2 = 30\\text{ N}$ (Salah).\n4) $E_{p,\\text{seri}} = \\frac{1}{2}(150)(0,4)^2 = 12\\text{ J} > E_{p,\\text{paralel}} = \\frac{1}{2}(600)(0,1)^2 = 3\\text{ J}$ (Benar).'
       },
       {
-        id: 'A4',
-        type: 'PG',
-        chapter: 'Fluida Dinamis',
-        question: 'Sebuah tangki terbuka berisi air setinggi $5\\text{ m}$ dari tanah. Pada dinding tangki terdapat lubang kecil pada ketinggian $1,8\\text{ m}$ dari tanah. Jarak mendatar jatuhnya air di tanah diukur dari dinding tangki adalah .... ($g = 10\\text{ m/s}^2$)',
-        options: ['$2,4\\text{ m}$', '$3,6\\text{ m}$', '$4,8\\text{ m}$', '$6,0\\text{ m}$', '$6,4\\text{ m}$'],
-        answer: 2,
-        explanation: 'Diketahui: $H = 5\\text{ m}$, $y = 1,8\\text{ m} \\Rightarrow h = H - y = 3,2\\text{ m}$.\\nDitanya: Jarak pancar $R$.\\nDijawab: $R = 2\\sqrt{h \\cdot y} = 2\\sqrt{3,2 \\times 1,8} = 2\\sqrt{5,76} = 2(2,4) = 4,8\\text{ m}$.'
+        id: 'A12',
+        type: 'MCMA',
+        chapter: 'Elastisitas & Hukum Hooke',
+        question: 'Seutas kawat logam berluas penampang $2\\text{ mm}^2$ dan panjang awal $2\\text{ m}$ ditarik gaya $400\\text{ N}$ sehingga bertambah panjang $2\\text{ mm}$. Pernyataan yang BENAR berdasarkan data tersebut adalah ....',
+        options: [
+          'Tegangan tarik yang dialami kawat sebesar $2 \\times 10^8\\text{ N/m}^2$.',
+          'Regangan linear kawat bernilai $1 \\times 10^{-3}$ tanpa satuan.',
+          'Modulus Young bahan kawat tersebut adalah $2 \\times 10^{11}\\text{ N/m}^2$.',
+          'Jika panjang awal kawat diganti menjadi $4\\text{ m}$ dengan bahan sama, nilai Modulus Youngnya ikut menjadi dua kali lipat.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $\\sigma = F/A = 400 / (2\\times 10^{-6}) = 2\\times 10^8\\text{ Pa}$ (Benar). $\\varepsilon = \\Delta L/L_0 = 2\\times 10^{-3}/2 = 10^{-3}$ (Benar). $E = \\sigma/\\varepsilon = 2\\times 10^{11}\\text{ Pa}$ (Benar). Modulus Young bergantung jenis bahan, tidak berubah jika panjang diubah (Opsi 4 Salah).'
       },
       {
-        id: 'A5',
-        type: 'PG',
-        chapter: 'Fluida Dinamis',
-        question: 'Air mengalir dalam pipa mendatar dari penampang besar $A_1 = 20\\text{ cm}^2$ ($v_1 = 2\\text{ m/s}$, $P_1 = 1,6 \\times 10^5\\text{ Pa}$) menuju penampang kecil $A_2 = 5\\text{ cm}^2$. Tekanan air di penampang kecil adalah .... ($\\rho = 1000\\text{ kg/m}^3$)',
-        options: ['$1,00 \\times 10^5\\text{ Pa}$', '$1,15 \\times 10^5\\text{ Pa}$', '$1,30 \\times 10^5\\text{ Pa}$', '$1,45 \\times 10^5\\text{ Pa}$', '$1,58 \\times 10^5\\text{ Pa}$'],
-        answer: 2,
-        explanation: 'Dijawab:\\n1) Kontinuitas: $A_1 v_1 = A_2 v_2 \\Rightarrow 20(2) = 5 v_2 \\Rightarrow v_2 = 8\\text{ m/s}$.\\n2) Bernoulli ($h_1=h_2$): $P_2 = P_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) = 160.000 + 500(4 - 64) = 130.000\\text{ Pa} = 1,30 \\times 10^5\\text{ Pa}$.'
+        id: 'A13',
+        type: 'MCMA',
+        chapter: 'Elastisitas & Hukum Hooke',
+        question: 'Sebuah pegas vertikal yang berada dalam batas elastisitasnya digantungi beban bermassa $m$ sehingga bertambah panjang $\\Delta x$. Manakah pernyataan yang BENAR mengenai grafik hubungan gaya $F$ terhadap pertambahan panjang $\\Delta x$?',
+        options: [
+          'Kemiringan (gradien) garis lurus pada grafik $F\\text{-}\\Delta x$ menyatakan besar konstanta pegas $k$.',
+          'Luas daerah segitiga di bawah grafik $F\\text{-}\\Delta x$ menyatakan besar energi potensial elastis pegas.',
+          'Jika massa beban diperbesar menjadi $3m$, energi potensial pegas menjadi $9$ kali lipat semula.',
+          'Jika pegas dipotong menjadi dua bagian sama panjang, konstanta tiap potongan menjadi setengah dari konstanta awal.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: Gradien $\\tan\\theta = F/\\Delta x = k$ (Benar). Luas segitiga $= \\frac{1}{2}F\\Delta x = E_p$ (Benar). Karena $E_p \\propto F^2 \\propto m^2$, massa $3\\times$ membuat $E_p$ menjadi $3^2 = 9\\times$ (Benar). Memotong pegas menjadi dua memperbesar konstanta menjadi $2k$ (Opsi 4 Salah).'
       },
       {
-        id: 'A6',
+        id: 'A14',
         type: 'MCMA',
         chapter: 'Fluida Dinamis',
-        question: 'Pernyataan manakah yang BENAR terkait penerapan Asas Bernoulli dan Persamaan Kontinuitas? (Pilih semua yang benar)',
+        question: 'Pernyataan manakah yang BENAR terkait penerapan Asas Bernoulli dan Persamaan Kontinuitas pada fluida ideal?',
         options: [
           'Jika diameter pipa menyempit menjadi setengah semula, kelajuan aliran air menjadi $4$ kali semula.',
           'Gaya angkat sayap pesawat timbul karena kelajuan udara di atas sayap lebih besar sehingga tekanan di atas sayap lebih kecil.',
@@ -2196,47 +2272,80 @@
         explanation: 'Dijawab: Rasio $v_2/v_1 = (d_1/d_2)^2 = 4$ (Benar). Prinsip sayap pesawat dan $R_{\\max}$ saat $h = H/2$ (Benar). Menurut kontinuitas debit selalu tetap $Q_1 = Q_2$ (Opsi 4 Salah).'
       },
       {
-        id: 'A7',
-        type: 'PG',
+        id: 'A15',
+        type: 'MCMA',
+        chapter: 'Fluida Dinamis',
+        question: 'Sebuah venturimeter tanpa manometer digunakan untuk mengukur kelajuan aliran air ($\\rho = 1000\\text{ kg/m}^3$). Luas penampang pipa utama $A_1 = 50\\text{ cm}^2$ dan luas tenggorokan $A_2 = 10\\text{ cm}^2$. Jika selisih tinggi permukaan air pada kedua tabung vertikal adalah $1,2\\text{ m}$ ($g = 10\\text{ m/s}^2$), pernyataan yang BENAR adalah ....',
+        options: [
+          'Kelajuan aliran air pada penampang tenggorokan ($v_2$) bernilai $5$ kali kelajuan di pipa utama ($v_1$).',
+          'Selisih tekanan hidrostatis antara pipa utama dan tenggorokan adalah $12.000\\text{ Pa}$.',
+          'Kelajuan aliran air di pipa utama ($v_1$) sebesar $1,0\\text{ m/s}$.',
+          'Debit air yang mengalir melalui venturimeter tersebut adalah $5 \\times 10^{-3}\\text{ m}^3/\\text{s}$.'
+        ],
+        answer: [0, 1, 2, 3],
+        explanation: 'Dijawab: $v_2 = (A_1/A_2)v_1 = 5v_1$ (Benar). $\\Delta P = \\rho g \\Delta h = 1000(10)(1,2) = 12.000\\text{ Pa}$ (Benar). Dari $v_1 = \\sqrt{\\frac{2 g \\Delta h}{(A_1/A_2)^2 - 1}} = \\sqrt{\\frac{24}{24}} = 1,0\\text{ m/s}$ (Benar). Debit $Q = A_1 v_1 = (50\\times 10^{-4})(1,0) = 5\\times 10^{-3}\\text{ m}^3/\\text{s}$ (Benar).'
+      },
+      {
+        id: 'A16',
+        type: 'MCMA',
+        chapter: 'Fluida Dinamis',
+        question: 'Sebuah tangki air terbuka memiliki tinggi kolom air $H = 4\\text{ m}$. Pada dinding tangki terdapat dua lubang kecil A dan B. Lubang A berada $1\\text{ m}$ di bawah permukaan air, sedangkan lubang B berada $1\\text{ m}$ di atas dasar tangki ($g = 10\\text{ m/s}^2$). Pernyataan yang BENAR adalah ....',
+        options: [
+          'Kecepatan semburan air dari lubang B ($\\sqrt{60}\\text{ m/s}$) lebih besar daripada lubang A ($\\sqrt{20}\\text{ m/s}$).',
+          'Jarak jangkauan mendatar pancaran air di lantai dari lubang A sama persis dengan lubang B ($R_A = R_B = 2\\sqrt{3}\\text{ m}$).',
+          'Waktu jatuh air menuju lantai dari lubang A lebih singkat daripada dari lubang B.',
+          'Jika lubang baru C dibuat tepat pada ketinggian $2\\text{ m}$ dari dasar tangki, jangkauan mendatarnya mencapai nilai maksimum $4\\text{ m}$.'
+        ],
+        answer: [0, 1, 3],
+        explanation: 'Dijawab: Lubang A ($h_A=1\\text{ m}, y_A=3\\text{ m}$) dan lubang B ($h_B=3\\text{ m}, y_B=1\\text{ m}$). $v_B = \\sqrt{20(3)} = \\sqrt{60} > v_A = \\sqrt{20}$ (Benar). $R_A = 2\\sqrt{1\\times 3} = 2\\sqrt{3}\\text{ m} = R_B$ (Benar). $t_A = \\sqrt{2(3)/10} > t_B = \\sqrt{2(1)/10}$ (Opsi 3 Salah). Saat $h=y=2\\text{ m}$, $R_{\\max} = 2\\sqrt{2\\times 2} = 4\\text{ m}$ (Benar).'
+      },
+      {
+        id: 'A17',
+        type: 'MCMA',
         chapter: 'Suhu, Kalor & Perpindahan Kalor',
-        question: 'Termometer buatan X memiliki titik tetap bawah $20^\\circ\\text{X}$ dan titik tetap atas $140^\\circ\\text{X}$. Jika suhu benda terukur $45^\\circ\\text{C}$, angka yang terbaca pada termometer X adalah ....',
-        options: ['$54^\\circ\\text{X}$', '$64^\\circ\\text{X}$', '$74^\\circ\\text{X}$', '$84^\\circ\\text{X}$', '$94^\\circ\\text{X}$'],
-        answer: 2,
-        explanation: 'Dijawab: $\\frac{C}{100} = \\frac{X - X_b}{X_a - X_b} \\Rightarrow \\frac{45}{100} = \\frac{X - 20}{140 - 20} \\Rightarrow 0,45 \\times 120 = X - 20 \\Rightarrow X = 54 + 20 = 74^\\circ\\text{X}$.'
+        question: 'Sebatang rel kereta api terbuat dari baja ($\\alpha = 1,2 \\times 10^{-5}/^\\circ\\text{C}$) memiliki panjang $20\\text{ m}$ pada suhu $20^\\circ\\text{C}$. Ketika siang hari suhu rel meningkat menjadi $45^\\circ\\text{C}$. Pernyataan yang BENAR adalah ....',
+        options: [
+          'Pertambahan panjang rel baja tersebut sebesar $6\\text{ mm}$.',
+          'Panjang akhir rel baja pada suhu $45^\\circ\\text{C}$ menjadi $20,006\\text{ m}$.',
+          'Koefisien muai volume baja tersebut bernilai $3,6 \\times 10^{-5}/^\\circ\\text{C}$.',
+          'Jika dua batang rel dipasang berderet rapat tanpa celah pada $20^\\circ\\text{C}$, keduanya tidak akan melengkung saat suhu naik ke $45^\\circ\\text{C}$.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $\\Delta L = L_0 \\alpha \\Delta T = 20 \\times (1,2\\times 10^{-5}) \\times 25 = 6\\times 10^{-3}\\text{ m} = 6\\text{ mm}$ (Benar). $L = 20,006\\text{ m}$ (Benar). $\\gamma = 3\\alpha = 3,6\\times 10^{-5}/^\\circ\\text{C}$ (Benar). Tanpa celah, rel akan tertekan dan melengkung (Opsi 4 Salah).'
       },
       {
-        id: 'A8',
-        type: 'PG',
+        id: 'A18',
+        type: 'MCMA',
         chapter: 'Suhu, Kalor & Perpindahan Kalor',
-        question: 'Sebanyak $100\\text{ g}$ es bersuhu $-10^\\circ\\text{C}$ dicampur dengan $200\\text{ g}$ air bersuhu $80^\\circ\\text{C}$. Jika $c_{\\text{es}} = 0,5\\text{ kal/g}^\\circ\\text{C}$, $L_f = 80\\text{ kal/g}$, dan $c_{\\text{air}} = 1\\text{ kal/g}^\\circ\\text{C}$, suhu akhir campuran adalah ....',
-        options: ['$15^\\circ\\text{C}$', '$20^\\circ\\text{C}$', '$25^\\circ\\text{C}$', '$30^\\circ\\text{C}$', '$40^\\circ\\text{C}$'],
-        answer: 2,
-        explanation: 'Dijawab: $Q_{\\text{lepas}} = Q_{\\text{terima}} \\Rightarrow 200(1)(80 - T_c) = 100(0,5)(10) + 100(80) + 100(1)(T_c - 0) \\Rightarrow 16.000 - 200T_c = 8.500 + 100T_c \\Rightarrow 300T_c = 7.500 \\Rightarrow T_c = 25^\\circ\\text{C}$.'
+        question: 'Perhatikan proses pemanasan $200\\text{ g}$ es dari suhu $-10^\\circ\\text{C}$ hingga seluruhnya menjadi air bersuhu $40^\\circ\\text{C}$ ($c_{\\text{es}} = 0,5\\text{ kal/g}^\\circ\\text{C}$, $L_f = 80\\text{ kal/g}$, $c_{\\text{air}} = 1\\text{ kal/g}^\\circ\\text{C}$). Pernyataan yang BENAR adalah ....',
+        options: [
+          'Kalor yang dibutuhkan untuk menaikkan suhu es dari $-10^\\circ\\text{C}$ menjadi $0^\\circ\\text{C}$ adalah $1.000\\text{ kalori}$.',
+          'Kalor laten yang diperlukan untuk meleburkan seluruh es pada suhu tetap $0^\\circ\\text{C}$ sebesar $16.000\\text{ kalori}$.',
+          'Kalor untuk memanaskan air dari $0^\\circ\\text{C}$ ke $40^\\circ\\text{C}$ adalah $8.000\\text{ kalori}$.',
+          'Total kalor yang diserap dari awal hingga akhir proses adalah $25.000\\text{ kalori}$.'
+        ],
+        answer: [0, 1, 2, 3],
+        explanation: 'Dijawab: $Q_1 = 200(0,5)(10) = 1.000\\text{ kal}$ (Benar). $Q_2 = 200(80) = 16.000\\text{ kal}$ (Benar). $Q_3 = 200(1)(40) = 8.000\\text{ kal}$ (Benar). $Q_{\\text{total}} = 1.000 + 16.000 + 8.000 = 25.000\\text{ kal}$ (Benar).'
       },
       {
-        id: 'A9',
-        type: 'ISIAN',
+        id: 'A19',
+        type: 'MCMA',
         chapter: 'Suhu, Kalor & Perpindahan Kalor',
-        question: 'Dua batang logam P dan Q memiliki panjang dan luas penampang sama, dengan konduktivitas termal $k_P = 2 k_Q$. Ujung bebas P bersuhu $120^\\circ\\text{C}$ dan ujung bebas Q bersuhu $30^\\circ\\text{C}$. Tentukan suhu pada sambungan kedua logam tersebut dalam satuan $^\\circ\\text{C}$! (Ketik angkanya saja)',
-        unit: '°C',
-        answer: 90,
-        tolerance: 0.2,
-        explanation: 'Dijawab: $H_P = H_Q \\Rightarrow k_P (120 - T_s) = k_Q (T_s - 30) \\Rightarrow 2(120 - T_s) = T_s - 30 \\Rightarrow 240 - 2T_s = T_s - 30 \\Rightarrow 3T_s = 270 \\Rightarrow T_s = 90^\\circ\\text{C}$.'
+        question: 'Sebuah jendela kaca rumah memiliki luas $2\\text{ m}^2$, ketebalan $4\\text{ mm}$, dan konduktivitas termal $k = 0,8\\text{ W/m}\\cdot\\text{K}$. Jika suhu udara luar $35^\\circ\\text{C}$ dan suhu dalam ruangan ber-AC adalah $25^\\circ\\text{C}$, pernyataan yang BENAR adalah ....',
+        options: [
+          'Laju perpindahan kalor secara konduksi menembus kaca jendela sebesar $4.000\\text{ Watt}$.',
+          'Dalam waktu $1\\text{ menit}$, energi kalor yang masuk ke ruangan melalui kaca tersebut adalah $240\\text{ kJ}$.',
+          'Jika ketebalan kaca digandakan menjadi $8\\text{ mm}$, laju kalor yang menembus kaca berkurang menjadi setengahnya.',
+          'Perpindahan kalor menembus kaca padat tersebut terutama berlangsung secara konveksi.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $H = \\frac{k A \\Delta T}{L} = \\frac{0,8 \\times 2 \\times 10}{4 \\times 10^{-3}} = 4.000\\text{ W}$ (Benar). Dalam $60\\text{ s}$, $Q = 4.000 \\times 60 = 240.000\\text{ J} = 240\\text{ kJ}$ (Benar). $H \\propto 1/L$, sehingga tebal $2\\times$ membuat $H$ menjadi $0,5\\times$ (Benar). Zat padat menghantarkan kalor secara konduksi (Opsi 4 Salah).'
       },
       {
-        id: 'A10',
-        type: 'PG',
-        chapter: 'Teori Kinetik Gas',
-        question: 'Gas ideal dalam silinder tertutup bersuhu $27^\\circ\\text{C}$ dan bertekanan $2\\text{ atm}$. Jika gas dipanaskan hingga $327^\\circ\\text{C}$ dan volumenya diperbesar menjadi $3$ kali semula, tekanan akhirnya menjadi ....',
-        options: ['$0,75\\text{ atm}$', '$1,33\\text{ atm}$', '$2,00\\text{ atm}$', '$3,00\\text{ atm}$', '$4,00\\text{ atm}$'],
-        answer: 1,
-        explanation: 'Diketahui: $T_1 = 300\\text{ K}$, $T_2 = 600\\text{ K}$, $P_1 = 2\\text{ atm}$, $V_2 = 3V_1$.\\nDijawab: $\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2} \\Rightarrow \\frac{2 V_1}{300} = \\frac{P_2 (3V_1)}{600} \\Rightarrow P_2 = \\frac{4}{3} \\approx 1,33\\text{ atm}$.'
-      },
-      {
-        id: 'A11',
+        id: 'A20',
         type: 'MCMA',
         chapter: 'Teori Kinetik Gas',
-        question: 'Suhu mutlak suatu gas ideal monoatomik di dalam wadah tertutup dinaikkan menjadi $4$ kali suhu mutlak semula pada volume tetap. Pernyataan yang BENAR adalah .... (Pilih semua yang benar)',
+        question: 'Suhu mutlak suatu gas ideal monoatomik di dalam wadah tertutup dinaikkan menjadi $4$ kali suhu mutlak semula pada volume tetap. Pernyataan yang BENAR adalah ....',
         options: [
           'Energi kinetik rata-rata molekul gas menjadi $4$ kali semula.',
           'Kelajuan efektif ($v_{\\text{rms}}$) molekul gas menjadi $2$ kali semula.',
@@ -2247,50 +2356,138 @@
         explanation: 'Dijawab: $E_k = \\frac{3}{2}kT \\propto T$ naik $4\\times$ (Benar). $v_{\\text{rms}} \\propto \\sqrt{T}$ naik $\\sqrt{4} = 2\\times$ (Benar). $P \\propto T$ naik $4\\times$ (Benar). $U = \\frac{3}{2}nRT$ juga naik $4\\times$ (Opsi 4 Salah).'
       },
       {
-        id: 'A12',
+        id: 'A21',
+        type: 'MCMA',
+        chapter: 'Teori Kinetik Gas',
+        question: 'Manakah asumsi-asumsi dasar yang benar dalam model Gas Ideal pada Teori Kinetik Gas?',
+        options: [
+          'Gas terdiri atas partikel-partikel sangat banyak yang bergerak acak ke segala arah memenuhi Hukum Newton.',
+          'Ukuran volume fisik tiap partikel gas jauh lebih kecil dibandingkan volume wadah yang ditempatinya.',
+          'Semua tumbukan antarpartikel gas maupun antara partikel dengan dinding wadah bersifat lenting sempurna.',
+          'Terdapat gaya tarik-menarik elektrostatik yang sangat kuat antarpartikel gas setiap saat.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: Sifat gas ideal mencakup gerak acak memenuhi Hukum Newton, volume partikel dapat diabaikan terhadap wadah, tumbukan lenting sempurna, dan tidak ada gaya interaksi antarpartikel kecuali saat bertumbukan (Opsi 4 Salah).'
+      },
+      {
+        id: 'A22',
+        type: 'MCMA',
+        chapter: 'Termodinamika',
+        question: 'Sebanyak $2\\text{ mol}$ gas ideal monoatomik mengalami proses isobarik pada tekanan $2 \\times 10^5\\text{ Pa}$ sehingga volumenya bertambah dari $3\\text{ liter}$ menjadi $8\\text{ liter}$. Pernyataan yang BENAR adalah ....',
+        options: [
+          'Usaha yang dilakukan oleh gas sebesar $+1.000\\text{ Joule}$.',
+          'Perubahan energi dalam gas ($\\Delta U$) bernilai $+1.500\\text{ Joule}$.',
+          'Kalor total yang diserap gas selama proses tersebut adalah $+2.500\\text{ Joule}$.',
+          'Suhu mutlak gas di akhir proses turun dibandingkan suhu awalnya.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $W = P\\Delta V = (2\\times 10^5)(5\\times 10^{-3}) = +1.000\\text{ J}$ (Benar). Untuk gas monoatomik isobarik: $\\Delta U = \\frac{3}{2} P \\Delta V = 1,5 \\times 1.000 = +1.500\\text{ J}$ (Benar). $Q = \\Delta U + W = 1.500 + 1.000 = +2.500\\text{ J}$ (Benar). Karena memuai pada $P$ tetap, suhu naik (Opsi 4 Salah).'
+      },
+      {
+        id: 'A23',
+        type: 'MCMA',
+        chapter: 'Termodinamika',
+        question: 'Suatu gas ideal mengalami ekspansi adiabatik ($Q = 0$) di dalam silinder terisolasi sempurna sehingga melakukan usaha luar sebesar $650\\text{ J}$. Pernyataan yang BENAR mengenai proses ini adalah ....',
+        options: [
+          'Tidak ada kalor yang masuk maupun keluar dari sistem gas ($\\Delta Q = 0$).',
+          'Energi dalam gas berkurang sebesar $650\\text{ J}$ ($\\Delta U = -650\\text{ J}$).',
+          'Suhu mutlak gas mengalami penurunan selama proses ekspansi berlangsung.',
+          'Pada diagram $P\\text{-}V$, kurva proses adiabatik memiliki kemiringan yang lebih landai daripada kurva isotermik.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: Adiabatik berarti $\\Delta Q = 0$ (Benar). $\\Delta U = \\Delta Q - W = 0 - 650 = -650\\text{ J}$ (Benar). Karena $\\Delta U < 0$, suhu gas turun (Benar). Kurva adiabatik lebih CURAM daripada isotermik karena $\\gamma > 1$ (Opsi 4 Salah).'
+      },
+      {
+        id: 'A24',
+        type: 'MCMA',
+        chapter: 'Termodinamika',
+        question: 'Sebuah mesin kalor Carnot menyerap kalor dari reservoir bersuhu tinggi $T_1 = 900\\text{ K}$ dan membuang sebagian kalor ke reservoir bersuhu rendah $T_2 = 360\\text{ K}$. Manakah pernyataan yang BENAR?',
+        options: [
+          'Efisiensi maksimum mesin Carnot tersebut adalah $60\\%$.',
+          'Jika mesin menyerap kalor $2.500\\text{ J}$, usaha mekanik yang dihasilkan sebesar $1.500\\text{ J}$.',
+          'Kalor yang dibuang ke reservoir dingin setiap siklus sebesar $40\\%$ dari kalor yang diserap.',
+          'Efisiensi mesin dapat ditingkatkan menjadi $100\\%$ dengan menurunkan $T_2$ hingga $100\\text{ K}$.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $\\eta = (1 - 360/900)\\times 100\\% = 60\\%$ (Benar). $W = 0,6 \\times 2.500 = 1.500\\text{ J}$ (Benar). $Q_2/Q_1 = 1 - 0,6 = 40\\%$ (Benar). Efisiensi $100\\%$ mustahil dicapai kecuali $T_2 = 0\\text{ K}$ (Opsi 4 Salah).'
+      },
+
+      // === NO. 25: BENAR / SALAH JAMAK (BSJ - TABEL 4 PERNYATAAN) ===
+      {
+        id: 'A25',
+        type: 'BSJ',
+        chapter: 'Termodinamika',
+        question: 'Suatu gas ideal mengalami siklus tertutup $A \\to B \\to C \\to A$ pada diagram $P\\text{-}V$ dengan koordinat titik $A(2\\text{ m}^3; 2\\times 10^5\\text{ Pa})$, $B(6\\text{ m}^3; 2\\times 10^5\\text{ Pa})$, dan $C(6\\text{ m}^3; 5\\times 10^5\\text{ Pa})$. Tentukan status Benar atau Salah untuk keempat pernyataan berikut!',
+        statements: [
+          'Proses $A \\to B$ merupakan proses isobarik dengan usaha gas sebesar $+8 \\times 10^5\\text{ Joule}$.',
+          'Proses $B \\to C$ merupakan proses isokhorik sehingga usaha yang dilakukan gas bernilai nol ($W_{BC} = 0$).',
+          'Usaha bersih satu siklus $A \\to B \\to C \\to A$ bernilai positif sebesar $+6 \\times 10^5\\text{ Joule}$.',
+          'Perubahan energi dalam gas setelah menempuh satu siklus lengkap kembali ke titik $A$ adalah nol ($\\Delta U_{\\text{siklus}} = 0$).'
+        ],
+        answer: [true, true, false, true],
+        explanation: 'Dijawab:\n1) $W_{AB} = P\\Delta V = (2\\times 10^5)(6-2) = +8\\times 10^5\\text{ J}$ (Benar).\n2) $V_B = V_C = 6\\text{ m}^3 \\Rightarrow W_{BC} = 0$ (Benar).\n3) Arah siklus $A \\to B \\to C \\to A$ berlawanan arah jarum jam sehingga usaha bersihnya NEGATIF ($-6\\times 10^5\\text{ J}$) (Salah).\n4) Kembali ke titik awal berarti suhu kembali ke nilai semula ($\\Delta T = 0$), sehingga $\\Delta U_{\\text{siklus}} = 0$ (Benar).'
+      },
+
+      // === NO. 26 - 30: ISIAN SINGKAT (5 SOAL) ===
+      {
+        id: 'A26',
+        type: 'ISIAN',
+        chapter: 'Elastisitas & Hukum Hooke',
+        question: 'Sebuah pegas memiliki konstanta gaya $k = 250\\text{ N/m}$. Jika pegas tersebut ditarik sehingga bertambah panjang $20\\text{ cm}$, hitunglah energi potensial elastis yang tersimpan dalam pegas dalam satuan Joule!',
+        unit: 'Joule',
+        acceptedAnswers: ['5', '5,0', '5.0', '5 joule', '5 j'],
+        numericAnswer: 5,
+        tolerance: 0.05,
+        explanation: 'Diketahui: $k = 250\\text{ N/m}$, $\\Delta x = 20\\text{ cm} = 0,2\\text{ m}$.\nDijawab: $E_p = \\frac{1}{2} k (\\Delta x)^2 = \\frac{1}{2}(250)(0,2)^2 = 125 \\times 0,04 = 5\\text{ Joule}$.'
+      },
+      {
+        id: 'A27',
+        type: 'ISIAN',
+        chapter: 'Fluida Dinamis',
+        question: 'Air mengalir di dalam pipa berluas penampang $25\\text{ cm}^2$ dengan kelajuan $4\\text{ m/s}$ menuju ujung nozzle berluas penampang $5\\text{ cm}^2$. Tentukan kelajuan pancaran air saat keluar dari ujung nozzle tersebut dalam satuan $\\text{m/s}$!',
+        unit: 'm/s',
+        acceptedAnswers: ['20', '20,0', '20.0', '20 m/s'],
+        numericAnswer: 20,
+        tolerance: 0.1,
+        explanation: 'Dijawab: Persamaan kontinuitas $A_1 v_1 = A_2 v_2 \\Rightarrow 25 \\times 4 = 5 \\times v_2 \\Rightarrow v_2 = \\frac{100}{5} = 20\\text{ m/s}$.'
+      },
+      {
+        id: 'A28',
+        type: 'ISIAN',
+        chapter: 'Suhu, Kalor & Perpindahan Kalor',
+        question: 'Dua batang logam P dan Q memiliki panjang dan luas penampang sama, dengan konduktivitas termal $k_P = 2 k_Q$. Ujung bebas P bersuhu $120^\\circ\\text{C}$ dan ujung bebas Q bersuhu $30^\\circ\\text{C}$. Tentukan suhu pada sambungan kedua logam tersebut dalam satuan $^\\circ\\text{C}$!',
+        unit: '°C',
+        acceptedAnswers: ['90', '90,0', '90.0', '90 c', '90 °c'],
+        numericAnswer: 90,
+        tolerance: 0.2,
+        explanation: 'Dijawab: $H_P = H_Q \\Rightarrow k_P (120 - T_s) = k_Q (T_s - 30) \\Rightarrow 2(120 - T_s) = T_s - 30 \\Rightarrow 240 - 2T_s = T_s - 30 \\Rightarrow 3T_s = 270 \\Rightarrow T_s = 90^\\circ\\text{C}$.'
+      },
+      {
+        id: 'A29',
         type: 'ISIAN',
         chapter: 'Teori Kinetik Gas',
-        question: 'Sebanyak $2\\text{ mol}$ gas diatomik pada suhu sedang $300\\text{ K}$ ($f = 5$, $R = 8,31\\text{ J/mol}\\cdot\\text{K}$) berada di dalam tabung tertutup. Hitunglah energi dalam total gas tersebut dalam satuan Joule! (Ketik angkanya saja)',
+        question: 'Sebanyak $2\\text{ mol}$ gas diatomik pada suhu sedang $300\\text{ K}$ ($f = 5$, $R = 8,31\\text{ J/mol}\\cdot\\text{K}$) berada di dalam tabung tertutup. Hitunglah energi dalam total gas tersebut dalam satuan Joule!',
         unit: 'Joule',
-        answer: 12465,
+        acceptedAnswers: ['12465', '12.465', '12465,0', '12465.0', '12465 j', '12465 joule'],
+        numericAnswer: 12465,
         tolerance: 5,
         explanation: 'Dijawab: $U = \\frac{f}{2} n R T = \\frac{5}{2} \\times 2 \\times 8,31 \\times 300 = 5 \\times 2.493 = 12.465\\text{ Joule}$.'
       },
       {
-        id: 'A13',
-        type: 'BSJ',
-        chapter: 'Termodinamika',
-        question: 'Suatu gas ideal mengalami siklus tertutup $A \\to B \\to C \\to A$ pada diagram $P\\text{-}V$ dengan titik $A(2\\text{ m}^3; 2\\times 10^5\\text{ Pa})$, $B(6\\text{ m}^3; 2\\times 10^5\\text{ Pa})$, dan $C(6\\text{ m}^3; 5\\times 10^5\\text{ Pa})$. Tentukan kebenaran tiga pernyataan berikut!',
-        statements: [
-          'Proses $A \\to B$ adalah proses isobarik dengan usaha gas sebesar $+8 \\times 10^5\\text{ J}$.',
-          'Proses $B \\to C$ adalah proses isokhorik sehingga usaha yang dilakukan gas bernilai nol ($W_{BC} = 0$).',
-          'Usaha bersih satu siklus $A \\to B \\to C \\to A$ bernilai positif sebesar $+6 \\times 10^5\\text{ J}$.'
-        ],
-        answer: [true, true, false],
-        explanation: 'Dijawab:\\n1) $W_{AB} = P\\Delta V = (2\\times 10^5)(6-2) = +8\\times 10^5\\text{ J}$ (Benar).\\n2) $V_B = V_C = 6\\text{ m}^3 \\Rightarrow W_{BC} = 0$ (Benar).\\n3) Arah siklus $A \\to B \\to C \\to A$ berlawanan arah jarum jam sehingga usaha bersihnya NEGATIF ($-6\\times 10^5\\text{ J}$) (Salah).'
-      },
-      {
-        id: 'A14',
-        type: 'PG',
-        chapter: 'Termodinamika',
-        question: 'Mesin Carnot bekerja di antara suhu reservoir tinggi $527^\\circ\\text{C}$ dan reservoir rendah $127^\\circ\\text{C}$. Jika mesin menyerap kalor $4.000\\text{ J}$ tiap siklus, usaha bersih yang dihasilkan adalah ....',
-        options: ['$1.000\\text{ J}$', '$1.500\\text{ J}$', '$2.000\\text{ J}$', '$2.500\\text{ J}$', '$3.000\\text{ J}$'],
-        answer: 2,
-        explanation: 'Diketahui: $T_1 = 527 + 273 = 800\\text{ K}$, $T_2 = 127 + 273 = 400\\text{ K}$, $Q_1 = 4.000\\text{ J}$.\\nDijawab: $\\eta = 1 - \\frac{400}{800} = 0,5$ ($50\\%$). Usaha $W = \\eta \\cdot Q_1 = 0,5 \\times 4.000 = 2.000\\text{ J}$.'
-      },
-      {
-        id: 'A15',
+        id: 'A30',
         type: 'ISIAN',
         chapter: 'Termodinamika',
-        question: 'Sebuah lemari es ideal menjaga suhu ruang pembeku pada $-13^\\circ\\text{C}$ di dalam ruangan dapur bersuhu $27^\\circ\\text{C}$. Jika kompresor menggunakan usaha listrik $200\\text{ J}$ tiap detik, berapa Joule kalor yang diserap dari ruang pembeku tiap detiknya? (Ketik angkanya saja)',
+        question: 'Sebuah lemari es ideal menjaga suhu ruang pembeku pada $-13^\\circ\\text{C}$ di dalam ruangan dapur bersuhu $27^\\circ\\text{C}$. Jika kompresor menggunakan usaha listrik $200\\text{ J}$ tiap detik, berapa Joule kalor yang diserap dari ruang pembeku tiap detiknya?',
         unit: 'Joule',
-        answer: 1300,
+        acceptedAnswers: ['1300', '1.300', '1300,0', '1300.0', '1300 j', '1300 joule'],
+        numericAnswer: 1300,
         tolerance: 1,
-        explanation: 'Diketahui: $T_2 = -13 + 273 = 260\\text{ K}$, $T_1 = 27 + 273 = 300\\text{ K}$, $W = 200\\text{ J}$.\\nDijawab: $K_p = \\frac{T_2}{T_1 - T_2} = \\frac{260}{40} = 6,5$. Kalor diserap $Q_2 = K_p \\cdot W = 6,5 \\times 200 = 1.300\\text{ Joule}$.'
+        explanation: 'Diketahui: $T_2 = -13 + 273 = 260\\text{ K}$, $T_1 = 27 + 273 = 300\\text{ K}$, $W = 200\\text{ J}$.\nDijawab: $K_p = \\frac{T_2}{T_1 - T_2} = \\frac{260}{40} = 6,5$. Kalor diserap $Q_2 = K_p \\cdot W = 6,5 \\times 200 = 1.300\\text{ Joule}$.'
       }
     ];
 
     const quizPackageB = [
+      // === NO. 1 - 10: PILIHAN GANDA BIASA (PG) ===
       {
         id: 'B1',
         type: 'PG',
@@ -2311,6 +2508,80 @@
       },
       {
         id: 'B3',
+        type: 'PG',
+        chapter: 'Fluida Dinamis',
+        question: 'Bak penampung terbuka berisi air setinggi $3,2\\text{ m}$. Terdapat lubang kebocoran pada jarak $0,8\\text{ m}$ di bawah permukaan atas air. Jarak mendatar jatuhnya pancaran air di tanah adalah .... ($g = 10\\text{ m/s}^2$)',
+        options: ['$1,6\\text{ m}$', '$2,4\\text{ m}$', '$2,77\\text{ m}$', '$3,2\\text{ m}$', '$4,0\\text{ m}$'],
+        answer: 2,
+        explanation: 'Diketahui: $H = 3,2\\text{ m}$, $h = 0,8\\text{ m} \\Rightarrow y = 3,2 - 0,8 = 2,4\\text{ m}$.\nDijawab: $R = 2\\sqrt{h \\cdot y} = 2\\sqrt{0,8 \\times 2,4} = 2\\sqrt{1,92} \\approx 2(1,385) = 2,77\\text{ m}$.'
+      },
+      {
+        id: 'B4',
+        type: 'PG',
+        chapter: 'Fluida Dinamis',
+        question: 'Air mengalir melalui pipa dari penampang $A_1 = 10\\text{ cm}^2$ ($v_1 = 3\\text{ m/s}$) menuju penampang $A_2 = 5\\text{ cm}^2$ yang berada $2\\text{ m}$ lebih tinggi daripada penampang $1$. Jika tekanan $P_1 = 2,0 \\times 10^5\\text{ Pa}$, tekanan $P_2$ adalah .... ($\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$)',
+        options: ['$1,45 \\times 10^5\\text{ Pa}$', '$1,665 \\times 10^5\\text{ Pa}$', '$1,80 \\times 10^5\\text{ Pa}$', '$1,95 \\times 10^5\\text{ Pa}$', '$2,10 \\times 10^5\\text{ Pa}$'],
+        answer: 1,
+        explanation: 'Dijawab: $v_2 = (10/5)(3) = 6\\text{ m/s}$. Bernoulli: $P_2 = P_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) - \\rho g(h_2 - h_1) = 200.000 + 500(9 - 36) - 1000(10)(2) = 200.000 - 13.500 - 20.000 = 166.500\\text{ Pa}$.'
+      },
+      {
+        id: 'B5',
+        type: 'PG',
+        chapter: 'Suhu, Kalor & Perpindahan Kalor',
+        question: 'Pada suhu berapakah skala termometer Fahrenheit dan skala termometer Celsius menunjukkan angka pembacaan yang sama persis?',
+        options: ['$-40^\\circ$', '$-20^\\circ$', '$0^\\circ$', '$+32^\\circ$', '$+40^\\circ$'],
+        answer: 0,
+        explanation: 'Dijawab: Misal $F = C = x \\Rightarrow x = \\frac{9}{5}x + 32 \\Rightarrow -\\frac{4}{5}x = 32 \\Rightarrow x = -40^\\circ$.'
+      },
+      {
+        id: 'B6',
+        type: 'PG',
+        chapter: 'Suhu, Kalor & Perpindahan Kalor',
+        question: 'Sebanyak $50\\text{ g}$ es bersuhu $0^\\circ\\text{C}$ dimasukkan ke dalam $150\\text{ g}$ air bersuhu $60^\\circ\\text{C}$. Jika $L_f = 80\\text{ kal/g}$ dan $c_{\\text{air}} = 1\\text{ kal/g}^\\circ\\text{C}$, suhu akhir campuran adalah ....',
+        options: ['$15^\\circ\\text{C}$', '$20^\\circ\\text{C}$', '$25^\\circ\\text{C}$', '$30^\\circ\\text{C}$', '$35^\\circ\\text{C}$'],
+        answer: 2,
+        explanation: 'Dijawab: $Q_{\\text{lepas}} = Q_{\\text{terima}} \\Rightarrow 150(1)(60 - T_c) = 50(80) + 50(1)(T_c - 0) \\Rightarrow 9.000 - 150T_c = 4.000 + 50T_c \\Rightarrow 200T_c = 5.000 \\Rightarrow T_c = 25^\\circ\\text{C}$.'
+      },
+      {
+        id: 'B7',
+        type: 'PG',
+        chapter: 'Teori Kinetik Gas',
+        question: 'Gas ideal dalam ruang tertutup bertekanan $4\\text{ atm}$ dan bersuhu $127^\\circ\\text{C}$. Jika gas dipanaskan pada volume tetap hingga tekanannya menjadi $6\\text{ atm}$, suhu akhir gas adalah ....',
+        options: ['$190,5^\\circ\\text{C}$', '$227^\\circ\\text{C}$', '$327^\\circ\\text{C}$', '$427^\\circ\\text{C}$', '$600^\\circ\\text{C}$'],
+        answer: 2,
+        explanation: 'Diketahui: $T_1 = 127 + 273 = 400\\text{ K}$, $P_1 = 4\\text{ atm}$, $P_2 = 6\\text{ atm}$.\nDijawab: $\\frac{P_1}{T_1} = \\frac{P_2}{T_2} \\Rightarrow T_2 = 400 \\times \\frac{6}{4} = 600\\text{ K} = 600 - 273 = 327^\\circ\\text{C}$.'
+      },
+      {
+        id: 'B8',
+        type: 'PG',
+        chapter: 'Teori Kinetik Gas',
+        question: 'Kelajuan efektif ($v_{\\text{rms}}$) molekul gas Helium ($M_r = 4\\text{ g/mol}$) pada suhu $27^\\circ\\text{C}$ adalah $v$. Kelajuan efektif molekul gas Oksigen ($M_r = 32\\text{ g/mol}$) pada suhu $327^\\circ\\text{C}$ adalah ....',
+        options: ['$\\frac{1}{4} v$', '$\\frac{1}{2} v$', '$v$', '$2 v$', '$4 v$'],
+        answer: 1,
+        explanation: 'Dijawab: $v_{\\text{rms}} \\propto \\sqrt{\\frac{T}{M_r}}$. Dengan $T_{\\text{He}} = 300\\text{ K}$ dan $T_{\\text{O2}} = 600\\text{ K}$, maka $\\frac{v_{\\text{O2}}}{v_{\\text{He}}} = \\sqrt{\\frac{600}{300} \\times \\frac{4}{32}} = \\sqrt{2 \\times \\frac{1}{8}} = \\sqrt{\\frac{1}{4}} = \\frac{1}{2}$.'
+      },
+      {
+        id: 'B9',
+        type: 'PG',
+        chapter: 'Termodinamika',
+        question: 'Sebuah mesin Carnot yang menggunakan reservoir suhu tinggi $600\\text{ K}$ memiliki efisiensi $40\\%$. Agar efisiensinya meningkat menjadi $60\\%$ dengan suhu reservoir rendah tetap, suhu reservoir tinggi harus dinaikkan menjadi ....',
+        options: ['$750\\text{ K}$', '$800\\text{ K}$', '$900\\text{ K}$', '$1.000\\text{ K}$', '$1.200\\text{ K}$'],
+        answer: 2,
+        explanation: 'Dijawab:\n1) Awal: $0,4 = 1 - \\frac{T_2}{600} \\Rightarrow \\frac{T_2}{600} = 0,6 \\Rightarrow T_2 = 360\\text{ K}$.\n2) Akhir: $0,6 = 1 - \\frac{360}{T_1\'} \\Rightarrow \\frac{360}{T_1\'} = 0,4 \\Rightarrow T_1\' = \\frac{360}{0,4} = 900\\text{ K}$.'
+      },
+      {
+        id: 'B10',
+        type: 'PG',
+        chapter: 'Termodinamika',
+        question: 'Suatu gas ideal dipanaskan pada volume tetap (isokhorik) sehingga menyerap kalor sebesar $850\\text{ J}$. Besar usaha yang dilakukan gas dan perubahan energi dalamnya berturut-turut adalah ....',
+        options: ['$0\\text{ J}$ dan $+850\\text{ J}$', '$+850\\text{ J}$ dan $0\\text{ J}$', '$-850\\text{ J}$ dan $+850\\text{ J}$', '$+425\\text{ J}$ dan $+425\\text{ J}$', '$0\\text{ J}$ dan $-850\\text{ J}$'],
+        answer: 0,
+        explanation: 'Dijawab: Pada proses isokhorik ($\\Delta V = 0$), usaha gas selalu $W = 0\\text{ J}$. Menurut Hukum I Termodinamika, $\\Delta U = \\Delta Q - W = 850 - 0 = +850\\text{ J}$.'
+      },
+
+      // === NO. 11 - 24: PILIHAN GANDA KOMPLEKS / MCMA (14 SOAL) ===
+      {
+        id: 'B11',
         type: 'MCMA',
         chapter: 'Elastisitas & Hukum Hooke',
         question: 'Tiga buah pegas identik masing-masing berkonstanta $k = 600\\text{ N/m}$ dirangkai secara paralel lalu dihubungkan seri dengan satu pegas identik keempat ($k = 600\\text{ N/m}$). Jika susunan digantungi beban $45\\text{ kg}$ ($g = 10\\text{ m/s}^2$), pernyataan yang BENAR adalah ....',
@@ -2321,28 +2592,38 @@
           'Pertambahan panjang pada pegas keempat lebih kecil daripada bagian paralel.'
         ],
         answer: [0, 1, 2],
-        explanation: 'Dijawab: $k_p = 3 \\times 600 = 1.800\\text{ N/m}$ (Benar). $\\frac{1}{k_{\\text{tot}}} = \\frac{1}{1800} + \\frac{1}{600} = \\frac{4}{1800} \\Rightarrow k_{\\text{tot}} = 450\\text{ N/m}$ (Benar). $\\Delta x_{\\text{tot}} = 450 / 450 = 1,0\\text{ m}$ (Benar).'
+        explanation: 'Dijawab: $k_p = 3 \\times 600 = 1.800\\text{ N/m}$ (Benar). $\\frac{1}{k_{\\text{tot}}} = \\frac{1}{1800} + \\frac{1}{600} = \\frac{4}{1800} \\Rightarrow k_{\\text{tot}} = 450\\text{ N/m}$ (Benar). $\\Delta x_{\\text{tot}} = 450 / 450 = 1,0\\text{ m}$ (Benar). $\\Delta x_4 = 450/600 = 0,75\\text{ m} > \\Delta x_p = 0,25\\text{ m}$ (Opsi 4 Salah).'
       },
       {
-        id: 'B4',
-        type: 'PG',
-        chapter: 'Fluida Dinamis',
-        question: 'Bak penampung terbuka berisi air setinggi $3,2\\text{ m}$. Terdapat lubang kebocoran pada jarak $0,8\\text{ m}$ di bawah permukaan atas air. Jarak mendatar jatuhnya pancaran air di tanah adalah .... ($g = 10\\text{ m/s}^2$)',
-        options: ['$1,6\\text{ m}$', '$2,4\\text{ m}$', '$2,77\\text{ m}$', '$3,2\\text{ m}$', '$4,0\\text{ m}$'],
-        answer: 2,
-        explanation: 'Diketahui: $H = 3,2\\text{ m}$, $h = 0,8\\text{ m} \\Rightarrow y = 3,2 - 0,8 = 2,4\\text{ m}$.\\nDijawab: $R = 2\\sqrt{h \\cdot y} = 2\\sqrt{0,8 \\times 2,4} = 2\\sqrt{1,92} \\approx 2(1,385) = 2,77\\text{ m}$.'
+        id: 'B12',
+        type: 'MCMA',
+        chapter: 'Elastisitas & Hukum Hooke',
+        question: 'Seutas kawat tembaga berluas penampang $4\\text{ mm}^2$ dan panjang $1,5\\text{ m}$ ($E = 1,2 \\times 10^{11}\\text{ Pa}$) ditarik dengan gaya $960\\text{ N}$. Pernyataan berikut yang BENAR adalah ....',
+        options: [
+          'Tegangan yang bekerja pada kawat tembaga tersebut adalah $2,4 \\times 10^8\\text{ Pa}$.',
+          'Regangan yang dialami kawat tembaga bernilai $2 \\times 10^{-3}$.',
+          'Pertambahan panjang kawat tembaga sebesar $3\\text{ mm}$.',
+          'Energi potensial elastis yang tersimpan di dalam kawat sebesar $1,44\\text{ Joule}$.'
+        ],
+        answer: [0, 1, 2, 3],
+        explanation: 'Dijawab: $\\sigma = 960 / (4\\times 10^{-6}) = 2,4\\times 10^8\\text{ Pa}$ (Benar). $\\varepsilon = \\sigma / E = (2,4\\times 10^8)/(1,2\\times 10^{11}) = 2\\times 10^{-3}$ (Benar). $\\Delta L = \\varepsilon \\cdot L_0 = 3\\times 10^{-3}\\text{ m} = 3\\text{ mm}$ (Benar). $E_p = \\frac{1}{2} F \\Delta L = 0,5 \\times 960 \\times 0,003 = 1,44\\text{ J}$ (Benar).'
       },
       {
-        id: 'B5',
-        type: 'PG',
-        chapter: 'Fluida Dinamis',
-        question: 'Air mengalir melalui pipa dari penampang $A_1 = 10\\text{ cm}^2$ ($v_1 = 3\\text{ m/s}$) menuju penampang $A_2 = 5\\text{ cm}^2$ yang berada $2\\text{ m}$ lebih tinggi daripada penampang $1$. Jika tekanan $P_1 = 2,0 \\times 10^5\\text{ Pa}$, tekanan $P_2$ adalah .... ($\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$)',
-        options: ['$1,45 \\times 10^5\\text{ Pa}$', '$1,665 \\times 10^5\\text{ Pa}$', '$1,80 \\times 10^5\\text{ Pa}$', '$1,95 \\times 10^5\\text{ Pa}$', '$2,10 \\times 10^5\\text{ Pa}$'],
-        answer: 1,
-        explanation: 'Dijawab: $v_2 = (10/5)(3) = 6\\text{ m/s}$. Bernoulli: $P_2 = P_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) - \\rho g(h_2 - h_1) = 200.000 + 500(9 - 36) - 1000(10)(2) = 200.000 - 13.500 - 20.000 = 166.500\\text{ Pa}$.'
+        id: 'B13',
+        type: 'MCMA',
+        chapter: 'Elastisitas & Hukum Hooke',
+        question: 'Empat buah pegas identik masing-masing memiliki konstanta $k = 400\\text{ N/m}$. Manakah kombinasi susunan yang menghasilkan konstanta pengganti yang TEPAT?',
+        options: [
+          'Keempat pegas disusun paralel menghasilkan konstanta pengganti $1.600\\text{ N/m}$.',
+          'Keempat pegas disusun seri menghasilkan konstanta pengganti $100\\text{ N/m}$.',
+          'Dua pegas paralel diserikan dengan dua pegas paralel lainnya menghasilkan konstanta pengganti $400\\text{ N/m}$.',
+          'Tiga pegas seri diparalelkan dengan satu pegas menghasilkan konstanta pengganti $1.200\\text{ N/m}$.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: 4 paralel $= 4(400) = 1.600\\text{ N/m}$ (Benar). 4 seri $= 400/4 = 100\\text{ N/m}$ (Benar). Dua blok paralel ($800\\text{ N/m}$) diserikan $= 800/2 = 400\\text{ N/m}$ (Benar). 3 seri ($400/3$) diparalel dengan $400$ menghasilkan $533,3\\text{ N/m}$ (Opsi 4 Salah).'
       },
       {
-        id: 'B6',
+        id: 'B14',
         type: 'MCMA',
         chapter: 'Fluida Dinamis',
         question: 'Sebuah pesawat terbang memiliki luas total sayap $50\\text{ m}^2$. Kelajuan aliran udara di atas sayap $240\\text{ m/s}$ dan di bawah sayap $200\\text{ m/s}$ ($\\rho_{\\text{udara}} = 1,2\\text{ kg/m}^3$). Pernyataan yang BENAR adalah ....',
@@ -2356,44 +2637,77 @@
         explanation: 'Dijawab: $\\Delta P = \\frac{1}{2}(1,2)(240^2 - 200^2) = 0,6(17.600) = 10.560\\text{ Pa}$ (Benar). $F = \\Delta P \\cdot A = 10.560 \\times 50 = 528.000\\text{ N} = 528\\text{ kN}$ (Benar). $m = F/g = 52.800\\text{ kg} = 52,8\\text{ ton}$ (Benar).'
       },
       {
-        id: 'B7',
-        type: 'PG',
+        id: 'B15',
+        type: 'MCMA',
+        chapter: 'Fluida Dinamis',
+        question: 'Air mengalir melalui pipa silinder mendatar dengan debit konstan $6 \\times 10^{-3}\\text{ m}^3/\\text{s}$. Luas penampang bagian pipa yang lebar adalah $30\\text{ cm}^2$ dan bagian yang sempit adalah $15\\text{ cm}^2$. Pernyataan yang BENAR adalah ....',
+        options: [
+          'Kelajuan aliran air pada bagian pipa yang lebar sebesar $2\\text{ m/s}$.',
+          'Kelajuan aliran air pada bagian pipa yang sempit sebesar $4\\text{ m/s}$.',
+          'Tekanan hidrostatis fluida di bagian pipa yang lebar lebih besar daripada di bagian pipa yang sempit.',
+          'Selisih tekanan antara bagian pipa lebar dan pipa sempit sebesar $6.000\\text{ Pa}$ ($\\rho = 1000\\text{ kg/m}^3$).'
+        ],
+        answer: [0, 1, 2, 3],
+        explanation: 'Dijawab: $v_1 = Q/A_1 = (6\\times 10^{-3})/(30\\times 10^{-4}) = 2\\text{ m/s}$ (Benar). $v_2 = Q/A_2 = 4\\text{ m/s}$ (Benar). Karena $v_1 < v_2$, maka $P_1 > P_2$ (Benar). $\\Delta P = \\frac{1}{2}(1000)(4^2 - 2^2) = 500(12) = 6.000\\text{ Pa}$ (Benar).'
+      },
+      {
+        id: 'B16',
+        type: 'MCMA',
+        chapter: 'Fluida Dinamis',
+        question: 'Manakah fenomena kehidupan sehari-hari berikut yang bekerja berdasarkan prinsip Asas Bernoulli?',
+        options: [
+          'Alat penyemprot parfum atau obat nyamuk manual saat pompa karet ditekan.',
+          'Atap rumah ringan yang terangkat ke atas saat terjadi angin puting beliung kencang.',
+          'Dua perahu motor yang bergerak sejajar berdekatan cenderung saling mendekat.',
+          'Dongkrak hidrolik yang mampu mengangkat mobil berat menggunakan gaya tekan kecil.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: Penyemprot parfum, atap terangkat angin kencang, dan tarikan dua perahu sejajar adalah penerapan Asas Bernoulli (Opsi 1, 2, 3 Benar). Dongkrak hidrolik bekerja berdasarkan Hukum Pascal pada fluida statis (Opsi 4 Salah).'
+      },
+      {
+        id: 'B17',
+        type: 'MCMA',
         chapter: 'Suhu, Kalor & Perpindahan Kalor',
-        question: 'Pada suhu berapakah skala termometer Fahrenheit dan skala termometer Celsius menunjukkan angka pembacaan yang sama persis?',
-        options: ['$-40^\\circ$', '$-20^\\circ$', '$0^\\circ$', '$+32^\\circ$', '$+40^\\circ$'],
-        answer: 0,
-        explanation: 'Dijawab: Misal $F = C = x \\Rightarrow x = \\frac{9}{5}x + 32 \\Rightarrow -\\frac{4}{5}x = 32 \\Rightarrow x = -40^\\circ$.'
+        question: 'Sebuah bejana kaca ($\\gamma_{\\text{kaca}} = 3 \\times 10^{-5}/^\\circ\\text{C}$) bervolume $1.000\\text{ cm}^3$ diisi penuh dengan raksa ($\\gamma_{\\text{raksa}} = 1,8 \\times 10^{-4}/^\\circ\\text{C}$) pada suhu $20^\\circ\\text{C}$. Kemudian sistem dipanaskan hingga suhu $70^\\circ\\text{C}$. Pernyataan yang BENAR adalah ....',
+        options: [
+          'Pertambahan volume bejana kaca sebesar $1,5\\text{ cm}^3$.',
+          'Pertambahan volume raksa sebesar $9,0\\text{ cm}^3$.',
+          'Volume raksa yang tumpah keluar dari bejana adalah $7,5\\text{ cm}^3$.',
+          'Tidak ada raksa yang tumpah karena kaca memuai lebih besar daripada raksa.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $\\Delta T = 50^\\circ\\text{C}$. $\\Delta V_{\\text{kaca}} = 1000(3\\times 10^{-5})(50) = 1,5\\text{ cm}^3$ (Benar). $\\Delta V_{\\text{raksa}} = 1000(1,8\\times 10^{-4})(50) = 9,0\\text{ cm}^3$ (Benar). $V_{\\text{tumpah}} = 9,0 - 1,5 = 7,5\\text{ cm}^3$ (Benar).'
       },
       {
-        id: 'B8',
-        type: 'PG',
+        id: 'B18',
+        type: 'MCMA',
         chapter: 'Suhu, Kalor & Perpindahan Kalor',
-        question: 'Sebanyak $50\\text{ g}$ es bersuhu $0^\\circ\\text{C}$ dimasukkan ke dalam $150\\text{ g}$ air bersuhu $60^\\circ\\text{C}$. Jika $L_f = 80\\text{ kal/g}$ dan $c_{\\text{air}} = 1\\text{ kal/g}^\\circ\\text{C}$, suhu akhir campuran adalah ....',
-        options: ['$15^\\circ\\text{C}$', '$20^\\circ\\text{C}$', '$25^\\circ\\text{C}$', '$30^\\circ\\text{C}$', '$35^\\circ\\text{C}$'],
-        answer: 2,
-        explanation: 'Dijawab: $Q_{\\text{lepas}} = Q_{\\text{terima}} \\Rightarrow 150(1)(60 - T_c) = 50(80) + 50(1)(T_c - 0) \\Rightarrow 9.000 - 150T_c = 4.000 + 50T_c \\Rightarrow 200T_c = 5.000 \\Rightarrow T_c = 25^\\circ\\text{C}$.'
+        question: 'Sebanyak $300\\text{ g}$ logam panas bersuhu $100^\\circ\\text{C}$ ($c_{\\text{logam}} = 0,2\\text{ kal/g}^\\circ\\text{C}$) dimasukkan ke dalam bejana berisi $240\\text{ g}$ air bersuhu $20^\\circ\\text{C}$ ($c_{\\text{air}} = 1\\text{ kal/g}^\\circ\\text{C}$). Jika wadah tidak menyerap kalor, pernyataan yang BENAR adalah ....',
+        options: [
+          'Suhu akhir kesetimbangan termal campuran adalah $36^\\circ\\text{C}$.',
+          'Kalor yang dilepaskan oleh logam panas sebesar $3.840\\text{ kalori}$.',
+          'Kalor yang diterima oleh air dingin sebesar $3.840\\text{ kalori}$.',
+          'Kapasitas kalor logam tersebut bernilai $60\\text{ kal/}^\\circ\\text{C}$.'
+        ],
+        answer: [0, 1, 2, 3],
+        explanation: 'Dijawab: $Q_{\\text{lepas}} = Q_{\\text{terima}} \\Rightarrow 300(0,2)(100 - T_c) = 240(1)(T_c - 20) \\Rightarrow 60(100 - T_c) = 240(T_c - 20) \\Rightarrow 100 - T_c = 4T_c - 80 \\Rightarrow 5T_c = 180 \\Rightarrow T_c = 36^\\circ\\text{C}$ (Benar). $Q = 60(64) = 3.840\\text{ kal}$ (Benar). $C = m c = 300 \\times 0,2 = 60\\text{ kal/}^\\circ\\text{C}$ (Benar).'
       },
       {
-        id: 'B9',
-        type: 'ISIAN',
+        id: 'B19',
+        type: 'MCMA',
         chapter: 'Suhu, Kalor & Perpindahan Kalor',
-        question: 'Sebuah benda hitam sempurna ($e = 1$) memiliki suhu mutlak $300\\text{ K}$ memancarkan daya radiasi sebesar $P$. Jika suhu mutlak benda dinaikkan menjadi $600\\text{ K}$, daya radiasinya menjadi berapa kali lipat semula? (Ketik angkanya saja)',
-        unit: 'kali',
-        answer: 16,
-        tolerance: 0.1,
-        explanation: 'Dijawab: Hukum Stefan-Boltzmann $P = e \\sigma A T^4 \\propto T^4$. Jika $T_2 = 2 T_1$, maka $P_2 / P_1 = 2^4 = 16$ kali semula.'
+        question: 'Manakah pernyataan yang BENAR mengenai tiga mekanisme perpindahan kalor (konduksi, konveksi, dan radiasi)?',
+        options: [
+          'Laju radiasi kalor permukaan benda sebanding dengan pangkat empat suhu mutlaknya ($T^4$).',
+          'Konveksi alami terjadi akibat perbedaan massa jenis fluida saat dipanaskan sehingga fluida panas bergerak naik.',
+          'Permukaan benda yang berwarna hitam kusam ($e \\approx 1$) merupakan penyerap sekaligus pemancar radiasi kalor yang baik.',
+          'Laju konduksi kalor pada batang logam berbanding lurus dengan panjang batang ($L$).'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: Hukum Stefan-Boltzmann $P \\propto T^4$ (Benar). Konveksi terjadi karena perubahan massa jenis fluida (Benar). Benda hitam kusam memiliki emisivitas tinggi (Benar). Laju konduksi berbanding TERBALIK dengan panjang batang $H \\propto 1/L$ (Opsi 4 Salah).'
       },
       {
-        id: 'B10',
-        type: 'PG',
-        chapter: 'Teori Kinetik Gas',
-        question: 'Gas ideal dalam ruang tertutup bertekanan $4\\text{ atm}$ dan bersuhu $127^\\circ\\text{C}$. Jika gas dipanaskan pada volume tetap hingga tekanannya menjadi $6\\text{ atm}$, suhu akhir gas adalah ....',
-        options: ['$190,5^\\circ\\text{C}$', '$227^\\circ\\text{C}$', '$327^\\circ\\text{C}$', '$427^\\circ\\text{C}$', '$600^\\circ\\text{C}$'],
-        answer: 2,
-        explanation: 'Diketahui: $T_1 = 127 + 273 = 400\\text{ K}$, $P_1 = 4\\text{ atm}$, $P_2 = 6\\text{ atm}$.\\nDijawab: $\\frac{P_1}{T_1} = \\frac{P_2}{T_2} \\Rightarrow T_2 = 400 \\times \\frac{6}{4} = 600\\text{ K} = 600 - 273 = 327^\\circ\\text{C}$.'
-      },
-      {
-        id: 'B11',
+        id: 'B20',
         type: 'MCMA',
         chapter: 'Teori Kinetik Gas',
         question: 'Gas Hidrogen ($M_r = 2\\text{ g/mol}$) dan gas Oksigen ($M_r = 32\\text{ g/mol}$) berada dalam dua tabung terpisah pada suhu mutlak yang sama $T = 300\\text{ K}$. Pernyataan yang BENAR adalah ....',
@@ -2407,44 +2721,131 @@
         explanation: 'Dijawab: $E_{k,\\text{trans}} = \\frac{3}{2}kT$ hanya bergantung suhu $T$ (Opsi 1 Benar, Opsi 4 Salah). $v_{\\text{rms,H2}} / v_{\\text{rms,O2}} = \\sqrt{32/2} = \\sqrt{16} = 4$ (Benar). Jika $T$ naik $4\\times$, $v_{\\text{rms}}$ naik $2\\times$ (Benar).'
       },
       {
-        id: 'B12',
+        id: 'B21',
+        type: 'MCMA',
+        chapter: 'Teori Kinetik Gas',
+        question: 'Sebuah tabung tertutup bervolume $20\\text{ liter}$ berisi gas ideal monoatomik pada tekanan $3 \\times 10^5\\text{ Pa}$. Pernyataan yang BENAR berdasarkan keadaan gas tersebut adalah ....',
+        options: [
+          'Energi dalam total gas di dalam tabung sebesar $9.000\\text{ Joule}$.',
+          'Jika jumlah partikel gas sebanyak $1,5 \\times 10^{24}$ molekul, energi kinetik rata-rata tiap molekul adalah $6 \\times 10^{-21}\\text{ J}$.',
+          'Jika gas dimampatkan secara isotermik hingga volumenya menjadi $5\\text{ liter}$, tekanannya naik menjadi $1,2 \\times 10^6\\text{ Pa}$.',
+          'Energi dalam gas monoatomik dirumuskan sebagai $U = \\frac{5}{2} P V$.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $U = \\frac{3}{2} P V = 1,5 \\times (3\\times 10^5) \\times (20\\times 10^{-3}) = 9.000\\text{ J}$ (Benar). $E_k = U/N = 9000 / (1,5\\times 10^{24}) = 6\\times 10^{-21}\\text{ J}$ (Benar). $P_2 = P_1 V_1 / V_2 = (3\\times 10^5)(20)/5 = 1,2\\times 10^6\\text{ Pa}$ (Benar). Untuk monoatomik $f=3$, bukan $5$ (Opsi 4 Salah).'
+      },
+      {
+        id: 'B22',
+        type: 'MCMA',
+        chapter: 'Termodinamika',
+        question: 'Suatu gas ideal mengalami proses isotermik pada suhu tetap $T = 400\\text{ K}$ sehingga volumenya memuai dari $V_1$ menjadi $2 V_1$. Jika usaha yang dilakukan gas selama ekspansi adalah $+1.800\\text{ J}$, pernyataan yang BENAR adalah ....',
+        options: [
+          'Perubahan energi dalam gas selama proses berlangsung bernilai nol ($\\Delta U = 0$).',
+          'Kalor yang diserap oleh gas dari lingkungan sebesar $+1.800\\text{ J}$.',
+          'Tekanan akhir gas berkurang menjadi setengah dari tekanan mula-mula.',
+          'Energi kinetik rata-rata molekul gas meningkat dua kali lipat.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: Isotermik berarti $T$ tetap, sehingga $\\Delta U = 0$ dan $E_k$ tetap (Opsi 1 Benar, Opsi 4 Salah). $\\Delta Q = \\Delta U + W = 0 + 1.800 = +1.800\\text{ J}$ (Benar). Hukum Boyle $P_2 = P_1/2$ (Benar).'
+      },
+      {
+        id: 'B23',
+        type: 'MCMA',
+        chapter: 'Termodinamika',
+        question: 'Sebanyak $3\\text{ mol}$ gas ideal monoatomik ($C_v = \\frac{3}{2}nR$, $C_p = \\frac{5}{2}nR$, $R = 8,3\\text{ J/mol}\\cdot\\text{K}$) dipanaskan dari $300\\text{ K}$ menjadi $400\\text{ K}$. Pernyataan yang BENAR adalah ....',
+        options: [
+          'Kapasitas kalor gas pada volume tetap ($C_v$) adalah $37,35\\text{ J/K}$.',
+          'Kapasitas kalor gas pada tekanan tetap ($C_p$) adalah $62,25\\text{ J/K}$.',
+          'Jika pemanasan dilakukan secara isobarik, kalor yang diperlukan adalah $6.225\\text{ J}$.',
+          'Tetapan Laplace ($\\gamma = C_p / C_v$) gas monoatomik tersebut bernilai $1,40$.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $C_v = 1,5 \\times 3 \\times 8,3 = 37,35\\text{ J/K}$ (Benar). $C_p = 2,5 \\times 3 \\times 8,3 = 62,25\\text{ J/K}$ (Benar). $Q_p = C_p \\Delta T = 62,25 \\times 100 = 6.225\\text{ J}$ (Benar). $\\gamma = 5/3 \\approx 1,67$ (Opsi 4 Salah).'
+      },
+      {
+        id: 'B24',
+        type: 'MCMA',
+        chapter: 'Termodinamika',
+        question: 'Sebuah mesin pendingin Carnot bekerja memindahkan kalor dari ruang dingin bersuhu $250\\text{ K}$ ke lingkungan bersuhu $300\\text{ K}$. Jika daya listrik kompresor mesin pendingin tersebut adalah $400\\text{ Watt}$, pernyataan yang BENAR adalah ....',
+        options: [
+          'Koefisien performansi ($K_p$) mesin pendingin tersebut adalah $5,0$.',
+          'Kalor yang diserap dari ruang dingin setiap detiknya sebesar $2.000\\text{ Joule}$.',
+          'Kalor yang dibuang ke lingkungan luar setiap detiknya sebesar $2.400\\text{ Joule}$.',
+          'Semakin kecil selisih suhu $(T_1 - T_2)$, nilai koefisien performansi mesin pendingin semakin kecil.'
+        ],
+        answer: [0, 1, 2],
+        explanation: 'Dijawab: $K_p = \\frac{T_2}{T_1 - T_2} = \\frac{250}{300 - 250} = 5,0$ (Benar). Tiap detik $W = 400\\text{ J}$, maka $Q_2 = K_p \\cdot W = 5 \\times 400 = 2.000\\text{ J}$ (Benar). $Q_1 = Q_2 + W = 2.400\\text{ J}$ (Benar). Jika $(T_1 - T_2)$ mengecil, $K_p$ membesar (Opsi 4 Salah).'
+      },
+
+      // === NO. 25: BENAR / SALAH JAMAK (BSJ - TABEL 4 PERNYATAAN) ===
+      {
+        id: 'B25',
+        type: 'BSJ',
+        chapter: 'Termodinamika',
+        question: 'Suatu gas ideal mengalami proses siklus persegi panjang $1 \\to 2 \\to 3 \\to 4 \\to 1$ searah jarum jam pada diagram $P\\text{-}V$ dengan $P_1 = P_2 = 4 \\times 10^5\\text{ Pa}$, $P_3 = P_4 = 1 \\times 10^5\\text{ Pa}$, $V_1 = V_4 = 1\\text{ m}^3$, dan $V_2 = V_3 = 4\\text{ m}^3$. Evaluasi empat pernyataan berikut!',
+        statements: [
+          'Usaha bersih dalam satu siklus penuh bernilai positif sebesar $+9 \\times 10^5\\text{ Joule}$.',
+          'Perubahan energi dalam gas selama satu siklus penuh adalah $\\Delta U_{\\text{siklus}} = +9 \\times 10^5\\text{ Joule}$.',
+          'Kalor bersih yang diserap gas dalam satu siklus penuh sama dengan usaha bersihnya ($Q_{\\text{siklus}} = +9 \\times 10^5\\text{ J}$).',
+          'Pada tahap $2 \\to 3$ dan $4 \\to 1$ yang berupa garis vertikal pada diagram $P\\text{-}V$, usaha yang dilakukan gas bernilai nol.'
+        ],
+        answer: [true, false, true, true],
+        explanation: 'Dijawab:\n1) Siklus searah jarum jam: $W = (4 - 1)\\times 10^5 \\times (4 - 1) = +9\\times 10^5\\text{ J}$ (Benar).\n2) Kembali ke titik awal ($\\Delta T = 0$), maka $\\Delta U_{\\text{siklus}} = 0$ (Salah).\n3) Karena $\\Delta U = 0$, maka $Q_{\\text{siklus}} = W = +9\\times 10^5\\text{ J}$ (Benar).\n4) Garis vertikal berarti volume konstan (isokhorik), sehingga $W = 0$ (Benar).'
+      },
+
+      // === NO. 26 - 30: ISIAN SINGKAT (5 SOAL) ===
+      {
+        id: 'B26',
+        type: 'ISIAN',
+        chapter: 'Elastisitas & Hukum Hooke',
+        question: 'Tiga buah pegas identik masing-masing memiliki konstanta $k = 150\\text{ N/m}$ disusun secara paralel untuk menopang sebuah beban. Tentukan besar konstanta pegas pengganti total susunan tersebut dalam satuan $\\text{N/m}$!',
+        unit: 'N/m',
+        acceptedAnswers: ['450', '450,0', '450.0', '450 n/m'],
+        numericAnswer: 450,
+        tolerance: 0.1,
+        explanation: 'Dijawab: Konstanta pengganti paralel untuk $3$ pegas identik adalah $k_p = k_1 + k_2 + k_3 = 150 + 150 + 150 = 450\\text{ N/m}$.'
+      },
+      {
+        id: 'B27',
+        type: 'ISIAN',
+        chapter: 'Fluida Dinamis',
+        question: 'Sebuah tangki terbuka berisi air setinggi $4,5\\text{ m}$. Pada dasar tangki tepat di dekat permukaan tanah terdapat lubang kecil yang terbuka. Hitunglah kecepatan semburan air yang keluar dari lubang tersebut dalam satuan $\\text{m/s}$! ($g = 10\\text{ m/s}^2$, tulis angka satu desimal jika perlu)',
+        unit: 'm/s',
+        acceptedAnswers: ['9,49', '9.49', '9,5', '9.5', '9,48', '9.48'],
+        numericAnswer: 9.49,
+        tolerance: 0.1,
+        explanation: 'Diketahui: $h = 4,5\\text{ m}$, $g = 10\\text{ m/s}^2$.\nDijawab: $v = \\sqrt{2 g h} = \\sqrt{2 \\times 10 \\times 4,5} = \\sqrt{90} \\approx 9,49\\text{ m/s}$ (atau $9,5\\text{ m/s}$).'
+      },
+      {
+        id: 'B28',
+        type: 'ISIAN',
+        chapter: 'Suhu, Kalor & Perpindahan Kalor',
+        question: 'Sebuah benda hitam sempurna ($e = 1$) memiliki suhu mutlak $300\\text{ K}$ memancarkan daya radiasi sebesar $P$. Jika suhu mutlak benda dinaikkan menjadi $600\\text{ K}$, daya radiasinya menjadi berapa kali lipat semula?',
+        unit: 'kali',
+        acceptedAnswers: ['16', '16,0', '16.0', '16 kali', '16x'],
+        numericAnswer: 16,
+        tolerance: 0.1,
+        explanation: 'Dijawab: Hukum Stefan-Boltzmann $P = e \\sigma A T^4 \\propto T^4$. Jika $T_2 = 2 T_1$, maka $P_2 / P_1 = 2^4 = 16$ kali semula.'
+      },
+      {
+        id: 'B29',
         type: 'ISIAN',
         chapter: 'Teori Kinetik Gas',
-        question: 'Tabung bervolume $8,314\\text{ liter}$ berisi gas oksigen ($M_r = 32\\text{ g/mol}$) pada suhu $27^\\circ\\text{C}$ dan tekanan $3 \\times 10^5\\text{ Pa}$ ($R = 8,314\\text{ J/mol}\\cdot\\text{K}$). Tentukan massa gas oksigen dalam tabung tersebut dalam satuan gram! (Ketik angkanya saja)',
+        question: 'Tabung bervolume $8,314\\text{ liter}$ berisi gas oksigen ($M_r = 32\\text{ g/mol}$) pada suhu $27^\\circ\\text{C}$ dan tekanan $3 \\times 10^5\\text{ Pa}$ ($R = 8,314\\text{ J/mol}\\cdot\\text{K}$). Tentukan massa gas oksigen dalam tabung tersebut dalam satuan gram!',
         unit: 'gram',
-        answer: 32,
+        acceptedAnswers: ['32', '32,0', '32.0', '32 g', '32 gram'],
+        numericAnswer: 32,
         tolerance: 0.2,
         explanation: 'Dijawab: $n = \\frac{PV}{RT} = \\frac{(3\\times 10^5)(8,314\\times 10^{-3})}{8,314 \\times 300} = 1\\text{ mol}$. Massa $m = n \\cdot M_r = 1 \\times 32 = 32\\text{ gram}$.'
       },
       {
-        id: 'B13',
-        type: 'BSJ',
-        chapter: 'Termodinamika',
-        question: 'Suatu gas ideal mengalami proses siklus persegi panjang $1 \\to 2 \\to 3 \\to 4 \\to 1$ searah jarum jam pada diagram $P\\text{-}V$ dengan $P_1 = P_2 = 4 \\times 10^5\\text{ Pa}$, $P_3 = P_4 = 1 \\times 10^5\\text{ Pa}$, $V_1 = V_4 = 1\\text{ m}^3$, dan $V_2 = V_3 = 4\\text{ m}^3$. Evaluasi tiga pernyataan berikut!',
-        statements: [
-          'Usaha bersih dalam satu siklus penuh bernilai positif sebesar $+9 \\times 10^5\\text{ Joule}$.',
-          'Perubahan energi dalam gas selama satu siklus penuh adalah $\\Delta U_{\\text{siklus}} = +9 \\times 10^5\\text{ Joule}$.',
-          'Kalor bersih yang diserap gas dalam satu siklus penuh sama dengan usaha bersihnya ($Q_{\\text{siklus}} = +9 \\times 10^5\\text{ J}$).'
-        ],
-        answer: [true, false, true],
-        explanation: 'Dijawab:\\n1) Siklus searah jarum jam: $W = (4 - 1)\\times 10^5 \\times (4 - 1) = +9\\times 10^5\\text{ J}$ (Benar).\\n2) Kembali ke titik awal ($\\Delta T = 0$), maka $\\Delta U_{\\text{siklus}} = 0$ (Salah).\\n3) Karena $\\Delta U = 0$, maka $Q_{\\text{siklus}} = W = +9\\times 10^5\\text{ J}$ (Benar).'
-      },
-      {
-        id: 'B14',
-        type: 'PG',
-        chapter: 'Termodinamika',
-        question: 'Sebuah mesin Carnot yang menggunakan reservoir suhu tinggi $600\\text{ K}$ memiliki efisiensi $40\\%$. Agar efisiensinya meningkat menjadi $60\\%$ dengan suhu reservoir rendah tetap, suhu reservoir tinggi harus dinaikkan menjadi ....',
-        options: ['$750\\text{ K}$', '$800\\text{ K}$', '$900\\text{ K}$', '$1.000\\text{ K}$', '$1.200\\text{ K}$'],
-        answer: 2,
-        explanation: 'Dijawab:\\n1) Awal: $0,4 = 1 - \\frac{T_2}{600} \\Rightarrow \\frac{T_2}{600} = 0,6 \\Rightarrow T_2 = 360\\text{ K}$.\\n2) Akhir: $0,6 = 1 - \\frac{360}{T_1\'} \\Rightarrow \\frac{360}{T_1\'} = 0,4 \\Rightarrow T_1\' = \\frac{360}{0,4} = 900\\text{ K}$.'
-      },
-      {
-        id: 'B15',
+        id: 'B30',
         type: 'ISIAN',
         chapter: 'Termodinamika',
-        question: 'Suatu gas ideal menyerap kalor sebesar $1.500\\text{ J}$ dan pada saat yang sama dimampatkan oleh gaya luar sehingga dikenai usaha sebesar $400\\text{ J}$. Berapa Joule pertambahan energi dalam gas tersebut? (Ketik angkanya saja)',
+        question: 'Suatu gas ideal menyerap kalor sebesar $1.500\\text{ J}$ dan pada saat yang sama dimampatkan oleh gaya luar sehingga dikenai usaha sebesar $400\\text{ J}$. Berapa Joule pertambahan energi dalam gas tersebut?',
         unit: 'Joule',
-        answer: 1900,
+        acceptedAnswers: ['1900', '1.900', '1900,0', '1900.0', '1900 j', '1900 joule'],
+        numericAnswer: 1900,
         tolerance: 1,
         explanation: 'Dijawab: Menyerap kalor $\\Delta Q = +1.500\\text{ J}$; dimampatkan (dikenai kerja) $W = -400\\text{ J}$. Hukum I Termodinamika: $\\Delta U = \\Delta Q - W = 1.500 - (-400) = 1.900\\text{ Joule}$.'
       }
@@ -2458,6 +2859,7 @@
     let flagsMap = {};
     let quizTimer = null;
     let clockSeconds = 0;
+    let navFilter = 'all';
 
     function startQuiz(pkg) {
       currentPackage = pkg;
@@ -2465,6 +2867,7 @@
       qIndex = 0;
       answersMap = {};
       flagsMap = {};
+      navFilter = 'all';
 
       document.getElementById('quiz-menu').classList.add('hidden');
       document.getElementById('quiz-result').classList.add('hidden');
@@ -2472,13 +2875,13 @@
 
       const pkgTag = document.getElementById('q-pkg-tag');
       if (pkg === 'A') {
-        pkgTag.textContent = 'Paket A • Latihan Mandiri';
+        pkgTag.textContent = 'Paket A • Latihan Mandiri (30 Soal)';
         pkgTag.className = 'px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-xs';
         clockSeconds = 0;
       } else {
-        pkgTag.textContent = 'Paket B • Simulasi CBT';
+        pkgTag.textContent = 'Paket B • Simulasi CBT (30 Soal)';
         pkgTag.className = 'px-2.5 py-1 rounded-lg bg-indigo-600 text-white font-bold text-xs';
-        clockSeconds = 3600; // 60 minutes countdown
+        clockSeconds = 5400; // 90 minutes countdown for 30 HOTS questions
       }
 
       clearInterval(quizTimer);
@@ -2497,14 +2900,14 @@
         updateClockUI();
       }, 1000);
 
+      setNavFilter('all');
       renderQuizQuestion();
-      renderQuizNav();
     }
 
     function updateClockUI() {
       const m = String(Math.floor(clockSeconds / 60)).padStart(2, '0');
       const s = String(clockSeconds % 60).padStart(2, '0');
-      document.getElementById('quiz-clock').textContent = (currentPackage === 'B' ? 'Sisa: ' : '') + m + ':' + s;
+      document.getElementById('quiz-clock').textContent = (currentPackage === 'B' ? 'Sisa: ' : 'Waktu: ') + m + ':' + s;
     }
 
     function exitToQuizMenu() {
@@ -2516,9 +2919,9 @@
     }
 
     function getQTypeLabel(t) {
-      if (t === 'PG') return 'Pilihan Ganda';
-      if (t === 'MCMA') return 'MCMA (Pilih >1)';
-      if (t === 'BSJ') return 'Benar - Salah';
+      if (t === 'PG') return 'Pilihan Ganda (5 Opsi)';
+      if (t === 'MCMA') return 'MCMA (Checkbox >1)';
+      if (t === 'BSJ') return 'Benar - Salah (4 Pernyataan)';
       return 'Isian Singkat';
     }
 
@@ -2527,7 +2930,7 @@
       if (val === undefined || val === null) return false;
       if (q.type === 'MCMA') return Array.isArray(val) && val.length > 0;
       if (q.type === 'BSJ') return Array.isArray(val) && val.every(function (v) { return v !== null; });
-      if (q.type === 'ISIAN') return !isNaN(val);
+      if (q.type === 'ISIAN') return String(val).trim().length > 0;
       return true;
     }
 
@@ -2542,9 +2945,30 @@
         return q.answer.every(function (x, i) { return x === val[i]; });
       }
       if (q.type === 'ISIAN') {
-        return Math.abs(val - q.answer) <= (q.tolerance || 0.05);
+        const cleanStr = String(val).trim().toLowerCase().replace(/\s+/g, ' ');
+        if (Array.isArray(q.acceptedAnswers) && q.acceptedAnswers.includes(cleanStr)) {
+          return true;
+        }
+        const parsedNum = parseFloat(cleanStr.replace(',', '.'));
+        if (!isNaN(parsedNum) && typeof q.numericAnswer === 'number') {
+          return Math.abs(parsedNum - q.numericAnswer) <= (q.tolerance || 0.05);
+        }
+        return false;
       }
       return false;
+    }
+
+    function setNavFilter(filterName) {
+      navFilter = filterName;
+      ['all', 'unanswered', 'flagged'].forEach(function (f) {
+        const btn = document.getElementById('nav-filt-' + f);
+        if (btn) {
+          btn.className = f === filterName
+            ? 'px-2.5 py-1 rounded-lg font-bold bg-indigo-600 text-white cursor-pointer'
+            : 'px-2.5 py-1 rounded-lg font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer';
+        }
+      });
+      renderQuizNav();
     }
 
     function renderQuizQuestion() {
@@ -2564,7 +2988,7 @@
       document.getElementById('q-body').innerHTML = '<p>' + q.question + '</p>';
       const inputBox = document.getElementById('q-inputs');
       const saved = answersMap[q.id];
-      const showInstant = (currentPackage === 'A' && isAnswered(q));
+      const showInstant = (currentPackage === 'A' && isAnswered(q) && (q.type === 'PG' || q._checked === true));
 
       if (q.type === 'PG') {
         const letters = ['A', 'B', 'C', 'D', 'E'];
@@ -2585,7 +3009,7 @@
         }).join('');
       } else if (q.type === 'MCMA') {
         const arr = Array.isArray(saved) ? saved : [];
-        inputBox.innerHTML = '<p class="text-xs font-bold text-violet-600 dark:text-violet-400 mb-2">* Pilih semua pernyataan yang benar:</p>' +
+        inputBox.innerHTML = '<p class="text-xs font-bold text-violet-600 dark:text-violet-400 mb-2">* Pilih semua pernyataan yang benar (lebih dari satu):</p>' +
           q.options.map(function (opt, idx) {
             const picked = arr.includes(idx);
             let cls = picked
@@ -2600,14 +3024,14 @@
               '">' + (picked ? '✓' : '') + '</span>' +
               '<span class="text-sm">' + opt + '</span></button>';
           }).join('') +
-          (currentPackage === 'A' ? '<button onclick="renderQuizQuestion()" class="mt-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer">Cek Jawaban &amp; Pembahasan</button>' : '');
+          (currentPackage === 'A' ? '<button onclick="checkInstantCurrent()" class="mt-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer">Cek Jawaban &amp; Pembahasan</button>' : '');
       } else if (q.type === 'BSJ') {
-        const arr = Array.isArray(saved) ? saved : [null, null, null];
+        const arr = Array.isArray(saved) ? saved : [null, null, null, null];
         inputBox.innerHTML =
           '<div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">' +
           '  <table class="w-full text-sm text-left">' +
           '    <thead class="bg-slate-100 dark:bg-slate-800 text-xs uppercase">' +
-          '      <tr><th class="p-3">Pernyataan</th><th class="p-3 text-center w-24">Benar</th><th class="p-3 text-center w-24">Salah</th></tr>' +
+          '      <tr><th class="p-3">Pernyataan (4 Baris)</th><th class="p-3 text-center w-24">Benar</th><th class="p-3 text-center w-24">Salah</th></tr>' +
           '    </thead>' +
           '    <tbody class="divide-y divide-slate-200 dark:divide-slate-800">' +
           q.statements.map(function (st, idx) {
@@ -2619,16 +3043,17 @@
           }).join('') +
           '    </tbody>' +
           '  </table>' +
-          '</div>';
+          '</div>' +
+          (currentPackage === 'A' ? '<button onclick="checkInstantCurrent()" class="mt-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer">Cek Jawaban &amp; Pembahasan</button>' : '');
       } else if (q.type === 'ISIAN') {
         const val = saved !== undefined ? saved : '';
         inputBox.innerHTML =
           '<div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-2.5">' +
-          '  <label class="block text-xs font-bold uppercase text-slate-500">Ketik Jawaban Angka Saja:</label>' +
+          '  <label class="block text-xs font-bold uppercase text-slate-500">Ketik Jawaban Singkat (mendukung koma/titik desimal):</label>' +
           '  <div class="flex flex-wrap items-center gap-3">' +
-          '    <input type="number" step="any" id="isian-field" value="' + val + '" oninput="pickIsian(\'' + q.id + '\', this.value)" placeholder="Contoh: 90" class="w-44 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 font-mono text-base font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />' +
+          '    <input type="text" id="isian-field" value="' + val + '" oninput="pickIsian(\'' + q.id + '\', this.value)" placeholder="Ketik jawaban..." class="w-48 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 font-mono text-base font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />' +
           '    <span class="text-sm font-mono font-bold text-slate-700 dark:text-slate-300">' + q.unit + '</span>' +
-          (currentPackage === 'A' ? '<button onclick="renderQuizQuestion()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer">Cek Jawaban</button>' : '') +
+          (currentPackage === 'A' ? '<button onclick="checkInstantCurrent()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer">Cek Jawaban</button>' : '') +
           '  </div>' +
           '</div>';
       }
@@ -2650,7 +3075,7 @@
           '    <span class="text-xs font-bold px-2 py-0.5 rounded bg-white/80 dark:bg-slate-900/80">' + q.chapter + '</span>' +
           '  </div>' +
           '  <div class="text-xs sm:text-sm leading-relaxed whitespace-pre-line pt-1 border-t border-slate-300/60 dark:border-slate-700/60">' +
-          q.explanation.replace(/\\n/g, '\n') +
+          q.explanation +
           '  </div>' +
           '</div>';
       } else {
@@ -2671,8 +3096,16 @@
       renderKaTeX();
     }
 
+    function checkInstantCurrent() {
+      const q = activeQuestions[qIndex];
+      if (!isAnswered(q)) return;
+      q._checked = true;
+      renderQuizQuestion();
+    }
+
     function pickPG(qid, idx) {
       answersMap[qid] = idx;
+      activeQuestions[qIndex]._checked = true;
       renderQuizQuestion();
     }
 
@@ -2683,20 +3116,22 @@
       if (arr.length === 0) delete answersMap[qid];
       else answersMap[qid] = arr.sort();
 
-      if (currentPackage === 'B') renderQuizQuestion();
-      else renderQuizNav();
+      activeQuestions[qIndex]._checked = false;
+      renderQuizQuestion();
     }
 
     function pickBSJ(qid, stIdx, val) {
-      let arr = Array.isArray(answersMap[qid]) ? answersMap[qid].slice() : [null, null, null];
+      let arr = Array.isArray(answersMap[qid]) ? answersMap[qid].slice() : [null, null, null, null];
       arr[stIdx] = val;
       answersMap[qid] = arr;
+      activeQuestions[qIndex]._checked = false;
       renderQuizQuestion();
     }
 
     function pickIsian(qid, val) {
       if (val === '' || val === null) delete answersMap[qid];
-      else answersMap[qid] = parseFloat(val);
+      else answersMap[qid] = val;
+      activeQuestions[qIndex]._checked = false;
       renderQuizNav();
     }
 
@@ -2724,12 +3159,17 @@
       const navEl = document.getElementById('q-nav-grid');
       navEl.innerHTML = activeQuestions.map(function (q, idx) {
         const ans = isAnswered(q);
+        const flagged = !!flagsMap[q.id];
         if (ans) count++;
+
+        if (navFilter === 'unanswered' && ans) return '';
+        if (navFilter === 'flagged' && !flagged) return '';
+
         let cls = 'border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300';
-        if (flagsMap[q.id]) {
+        if (flagged) {
           cls = 'bg-amber-400 text-slate-950 font-bold border-amber-500';
         } else if (ans) {
-          if (currentPackage === 'A') {
+          if (currentPackage === 'A' && (q.type === 'PG' || q._checked)) {
             cls = isCorrectAnswer(q)
               ? 'bg-emerald-600 text-white font-bold border-emerald-600'
               : 'bg-rose-600 text-white font-bold border-rose-600';
@@ -2738,7 +3178,7 @@
           }
         }
         if (idx === qIndex) cls += ' ring-2 ring-offset-2 ring-indigo-500 dark:ring-offset-slate-900';
-        return '<button onclick="jumpQuestion(' + idx + ')" class="h-9 rounded-lg text-xs transition-all cursor-pointer ' + cls + '">' + (idx + 1) + '</button>';
+        return '<button onclick="jumpQuestion(' + idx + ')" class="h-8 rounded-lg text-xs transition-all cursor-pointer ' + cls + '">' + (idx + 1) + '</button>';
       }).join('');
 
       document.getElementById('q-progress-text').textContent = count + ' / ' + activeQuestions.length + ' Terjawab';
@@ -2767,17 +3207,17 @@
       });
 
       const score = Math.round((correct / activeQuestions.length) * 100);
-      const elapsed = currentPackage === 'A' ? clockSeconds : (3600 - clockSeconds);
+      const elapsed = currentPackage === 'A' ? clockSeconds : (5400 - clockSeconds);
       const m = String(Math.floor(elapsed / 60)).padStart(2, '0');
       const s = String(elapsed % 60).padStart(2, '0');
 
-      document.getElementById('res-pkg-tag').textContent = 'HASIL PAKET ' + currentPackage;
+      document.getElementById('res-pkg-tag').textContent = 'HASIL PAKET ' + currentPackage + ' (30 SOAL)';
       document.getElementById('res-score').textContent = score;
       document.getElementById('res-correct').textContent = correct + ' / ' + activeQuestions.length;
       document.getElementById('res-wrong').textContent = (activeQuestions.length - correct) + ' / ' + activeQuestions.length;
       document.getElementById('res-time').textContent = m + ':' + s;
       document.getElementById('res-feedback').textContent = score >= 80
-        ? 'Sangat memuaskan! Kamu sudah menguasai konsep inti dan perhitungan HOTS PAS Fisika.'
+        ? 'Luar biasa! Kamu sudah sangat siap menghadapi PAS Fisika Semester 1.'
         : 'Terus berlatih! Pelajari langkah pembahasan KaTeX di bawah ini untuk meningkatkan ketelitian.';
 
       document.getElementById('res-review-list').innerHTML = items.map(function (it) {
@@ -2795,7 +3235,7 @@
           '  </div>' +
           '  <p class="text-sm sm:text-base font-medium text-slate-900 dark:text-slate-100">' + it.q.question + '</p>' +
           '  <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm whitespace-pre-line leading-relaxed text-slate-800 dark:text-slate-200">' +
-          it.q.explanation.replace(/\\n/g, '\n') +
+          it.q.explanation +
           '  </div>' +
           '</div>';
       }).join('');
